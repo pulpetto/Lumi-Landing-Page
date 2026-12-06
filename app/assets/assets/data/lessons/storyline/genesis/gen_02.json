@@ -1,0 +1,176 @@
+{
+    "meta": {
+        "id": "gen_02",
+        "title": "The Whisper in the Garden",
+        "bible_ref": "Genesis 2:15 - 3:24"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "in_love",
+            "text": "Imagine living in a place with perfect relationships, meaningful work, and zero stress."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "subtle_smile",
+            "text": "Would be nice, wouldn't it?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "Well, that was daily life for the very first humans in the garden of Eden."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "amazed",
+            "text": "Peak life.",
+            "image_asset": "gen_02_01"
+        },
+        {
+            "type": "info_img",
+            "character_pose": "explaining",
+            "text": "But God gave them one rule: DO NOT EAT FROM THE TREE OF KNOWLEDGE.",
+            "image_asset": "gen_02_02"
+        },
+        {
+            "type": "info_img",
+            "character_pose": "scared",
+            "text": "Then a mysterious serpent showed up.",
+            "image_asset": "gen_02_03"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "thinking",
+            "text": "What do you think did he try to convince them?",
+            "options": [
+                {
+                    "text": "That God was secretly holding the best stuff back",
+                    "is_correct": true
+                },
+                {
+                    "text": "That they should start a podcast about garden living"
+                },
+                {
+                    "text": "That they should obey God's word"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Exactly. He planted the idea that God wasn't entirely good or trustworthy.",
+                    "pose": "pointing_up"
+                },
+                "wrong": {
+                    "text": "Not quite! He actually convinced them that God was holding out on them.",
+                    "pose": "scratching"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "explaining",
+            "text": "Sin wasn't just about breaking an arbitrary rule over a piece of fruit.",
+            "image_asset": "gen_02_04"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "It was about choosing suspicion over trust."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "shocked",
+            "text": "The moment they believed that lie, everything fell apart."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "What was their immediate reaction after realizing they messed up?",
+            "options": [
+                {
+                    "text": "They apologized and asked for forgiveness"
+                },
+                {
+                    "text": "They felt ashamed, hid in the bushes, and blamed each other",
+                    "is_correct": true
+                },
+                {
+                    "text": "They desperately tried to glue the fruit back on the tree"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Right. They hid. We've all felt that gut-sinking instinct to cover our tracks.",
+                    "pose": "subtle_smile"
+                },
+                "wrong": {
+                    "text": "I wish! But no, they felt deep shame, hid themselves, and started pointing fingers.",
+                    "pose": "dejected"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "scared",
+            "text": "That sudden urge to hide and blame someone else?",
+            "image_asset": "gen_02_05"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "That’s the exact same alienation humanity has struggled with ever since."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "They traded perfect intimacy with God for the illusion of control."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "reading_concerned",
+            "text": "So, what happened to the humans after this ultimate betrayal?",
+            "options": [
+                {
+                    "text": "God gave them a harsh lecture but let them stay"
+                },
+                {
+                    "text": "They were exiled from the garden and into the wild",
+                    "is_correct": true
+                },
+                {
+                    "text": "They were put in a heavenly timeout corner"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yes. They had to leave paradise. It's a tragic loss of the home they were made for.",
+                    "pose": "crying"
+                },
+                "wrong": {
+                    "text": "Actually, they were cast out of the garden entirely. A tragic loss.",
+                    "pose": "crying"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "waiting",
+            "text": "Leaving the garden meant facing a broken world full of thorns, suffering, and hardship.",
+            "image_asset": "gen_02_06"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "When we try to seize control or hide in shame, we fall for that exact same lie."
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, when I am tempted to doubt Your goodness, help me to trust You instead of hiding in shame. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "intrigued",
+            "text": "Adam & Eve were cast out into the wild. But will their kids do any better?"
+        }
+    ]
+}

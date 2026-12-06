@@ -1,0 +1,164 @@
+{
+    "meta": {
+        "id": "gen_08",
+        "title": "Forcing God's Hand",
+        "bible_ref": "Genesis 16:1-16"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "thinking",
+            "text": "Ever felt like life is moving too slow and you just need to make things happen yourself?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "In our hustle culture, we are constantly tempted to force outcomes when God seems slow."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "waiting",
+            "text": "That exact impatience hit Abram and Sarai. God promised them a child, but years passed with no baby.",
+            "image_asset": "gen_08_01"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "So, what did Sarai decide to do to 'help' God out?",
+            "options": [
+                {
+                    "text": "She prayed harder and waited patiently"
+                },
+                {
+                    "text": "She forced her servant Hagar to have Abram's child",
+                    "is_correct": true
+                },
+                {
+                    "text": "She adopted a stray camel"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yep. They tried to manufacture God’s promise on their own terms.",
+                    "pose": "dejected"
+                },
+                "wrong": {
+                    "text": "Not quite! They actually took matters into their own hands in a very damaging way.",
+                    "pose": "explaining"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "angry",
+            "text": "Sarai gave her servant Hagar to Abram. But this shortcut immediately created a toxic mess of jealousy.",
+            "image_asset": "gen_08_02"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "Instead of a happy family, it caused deep trauma and fractured relationships."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "When we try to shortcut God's will, we often leave a lot of collateral damage in our wake."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "crying",
+            "text": "Treated harshly and feeling completely used, Hagar ran away into the unforgiving desert.",
+            "image_asset": "gen_08_03"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "shocked",
+            "text": "While Hagar was crying alone by a desert spring, who suddenly found her?",
+            "options": [
+                {
+                    "text": "A passing merchant selling water"
+                },
+                {
+                    "text": "The angel of the Lord",
+                    "is_correct": true
+                },
+                {
+                    "text": "A mirage of Abram"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Exactly! God Himself met her right in the middle of her wreckage.",
+                    "pose": "extatic_jump"
+                },
+                "wrong": {
+                    "text": "Actually, it was the angel of the Lord! God didn't leave her alone out there.",
+                    "pose": "subtle_smile"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "amazed",
+            "text": "God didn't just tell her to go back; He promised to bless her and give her a multitude of descendants."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "subtle_smile",
+            "text": "In a world where she was treated as disposable, God gave this marginalized servant incredible dignity."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "thinking",
+            "text": "Hagar was so moved by this encounter, she gave God a special name. What was it?",
+            "options": [
+                {
+                    "text": "\"The God who provides\""
+                },
+                {
+                    "text": "\"The God who sees me\"",
+                    "is_correct": true
+                },
+                {
+                    "text": "\"The God of the desert\""
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Beautiful, right? She realized she wasn't invisible to Him.",
+                    "pose": "in_love"
+                },
+                "wrong": {
+                    "text": "Close, but she gave Him a deeply personal name: \"The God who sees me\".",
+                    "pose": "pointing_up"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "explaining",
+            "text": "Even when human impatience creates an absolute disaster...",
+            "image_asset": "gen_08_04"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "in_love",
+            "text": "...God intimately sees and cares for the victims caught in the wreckage."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "You cannot shortcut God's will. But you are never invisible to Him."
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, when I am tempted to force outcomes, give me patience, and remind me that You truly see me. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "intrigued",
+            "text": "Abram now has a son, but born the wrong way. Meanwhile, a neighboring city is about to face the wrath of God..."
+        }
+    ]
+}

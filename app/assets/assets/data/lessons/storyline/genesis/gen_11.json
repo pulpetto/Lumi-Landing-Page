@@ -1,0 +1,185 @@
+{
+    "meta": {
+        "id": "gen_11",
+        "title": "The Knife on the Mountain",
+        "bible_ref": "Genesis 22:1-19"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "thinking",
+            "text": "Have you ever loved something so much you felt like you couldn't live without it?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "Maybe a dream job, a relationship, or just a specific plan for your life."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "What happens if God asks you to let it go?"
+        },
+        {
+            "type": "info_img",
+            "character_pose": "amazed",
+            "text": "Abraham had waited 100 years for his son, Isaac. He was the center of his world.",
+            "image_asset": "gen_11_01"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "shocked",
+            "text": "Isaac wasn't just a beloved child. He was the living, breathing proof of God's promise."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "So one day, God gave Abraham an absolutely crushing command. What was it?",
+            "options": [
+                {
+                    "text": "To enroll Isaac in a prestigious desert academy"
+                },
+                {
+                    "text": "To sacrifice Isaac on a mountain",
+                    "is_correct": true
+                },
+                {
+                    "text": "To ground him until his 30th birthday"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Exactly. The hardest, most agonizing command imaginable.",
+                    "pose": "crying"
+                },
+                "wrong": {
+                    "text": "Unfortunately, no. God asked him for the unthinkable: to sacrifice his only son.",
+                    "pose": "crying"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "dejected",
+            "text": "God told him to take his only son to Mount Moriah and offer him there.",
+            "image_asset": "gen_11_02"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "Imagine the crushing silence of that three-day hike."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "Abraham was being asked to surrender the very thing he needed most for his happiness."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "thinking",
+            "text": "When they finally reached the top, what did Isaac notice was missing?",
+            "options": [
+                {
+                    "text": "Abraham's favorite walking stick"
+                },
+                {
+                    "text": "The matches to start the fire"
+                },
+                {
+                    "text": "The animal for the sacrifice",
+                    "is_correct": true
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Right. He noticed they had everything for an altar... except the sacrifice.",
+                    "pose": "sad"
+                },
+                "wrong": {
+                    "text": "Not quite! He actually noticed they didn't have an animal for the sacrifice.",
+                    "pose": "sad"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "explaining",
+            "text": "\"Where is the lamb for the burnt offering?\" Isaac asked.",
+            "image_asset": "gen_11_03"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "crying",
+            "text": "Abraham just swallowed his grief and said, \"God will provide.\""
+        },
+        {
+            "type": "info_img",
+            "character_pose": "scared",
+            "text": "Abraham bound Isaac, laid him on the altar, and literally raised the knife.",
+            "image_asset": "gen_11_04"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "shocked",
+            "text": "He was fully prepared to trust God in the pitch black of this impossible moment."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "Right before the unthinkable happened, what stopped him?",
+            "options": [
+                {
+                    "text": "He fainted from the stress"
+                },
+                {
+                    "text": "An angel of the Lord called out from heaven",
+                    "is_correct": true
+                },
+                {
+                    "text": "Isaac used self-defense to escape"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yes! God intervened at the absolute last second.",
+                    "pose": "extatic_jump"
+                },
+                "wrong": {
+                    "text": "Haha no! An angel actually called out from heaven right before it was too late.",
+                    "pose": "laughing"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "amazed",
+            "text": "An angel yelled \"Stop!\" and showed Abraham a ram caught in the bushes.",
+            "image_asset": "gen_11_05"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "God didn't actually want a casualty. He wanted Abraham's ultimate trust."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "Sometimes God asks us to loosen our grip on the things we idolize..."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "subtle_smile",
+            "text": "...not to hurt us, but to remind us that He is our true provider."
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, when I am terrified to let go of what I love, help me trust that You will always provide. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "shocked",
+            "text": "Abraham passed the ultimate test. But Isaac's future family is about to be torn apart by a stolen blessing!"
+        }
+    ]
+}

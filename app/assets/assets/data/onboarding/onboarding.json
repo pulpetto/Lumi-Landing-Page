@@ -1,0 +1,388 @@
+[
+    {
+        "type": "intro",
+        "character_pose": "waving",
+        "text": "Hey! I'm Lumi."
+    },
+    {
+        "type": "intro",
+        "character_pose": "scratching",
+        "text": "Ever felt that the Bible is simply... boring?"
+    },
+    {
+        "type": "intro",
+        "character_pose": "thinking",
+        "text": "Or maybe you've tried reading it, but got lost in confusing stories and long chapters?"
+    },
+    {
+        "type": "intro",
+        "character_pose": "reading",
+        "text": "And thought that you cannot really relate to it's stories?"
+    },
+    {
+        "type": "intro",
+        "character_pose": "praying",
+        "text": "I get it. I really do. You are not alone. This doesn't have to be that way."
+    },
+    {
+        "type": "intro",
+        "character_pose": "pointing_up",
+        "text": "The problem isn't you."
+    },
+    {
+        "type": "intro",
+        "character_pose": "warning",
+        "text": "But rather in how the Bible was presented to you."
+    },
+    {
+        "type": "intro",
+        "character_pose": "intrigued",
+        "text": "I'm here to help you get to know the Bible... without falling asleep or getting confused."
+    },
+    {
+        "type": "intro",
+        "character_pose": "amazed",
+        "text": "And more importantly, help you understand how certain Bible stories could relate to you."
+    },
+    {
+        "type": "intro",
+        "character_pose": "extatic_jump",
+        "text": "You are going the experience the Bible like never before."
+    },
+    {
+        "type": "intro",
+        "character_pose": "muscular",
+        "text": "No long chapters. No confusing jargon. No boring stuff."
+    },
+    {
+        "type": "intro",
+        "character_pose": "idle",
+        "text": "Just the pure sauce of the greatest story ever told!"
+    },
+    {
+        "type": "intro",
+        "character_pose": "intrigued",
+        "text": "But first, let me get to know you!"
+    },
+    {
+        "step": "main_goal",
+        "type": "question_multiple_choice",
+        "character_pose": "waving",
+        "text": "What's your main goal with the Bible & faith right now?",
+        "options": [
+            {
+                "text": "I want to be more consistent.",
+                "icon": "flame",
+                "reaction_screen": {
+                    "character_pose": "muscular",
+                    "text": "Consistency is tough, but you're in the right place! We'll build this habit together, brick by brick."
+                }
+            },
+            {
+                "text": "I want to actually understand the stories.",
+                "icon": "book",
+                "reaction_screen": {
+                    "character_pose": "reading",
+                    "text": "Yeah, the Bible is over 700,000 words long and can be super confusing. I'm going to break it down so it finally makes sense."
+                }
+            },
+            {
+                "text": "I'm looking for some peace and guidance.",
+                "icon": "dove",
+                "reaction_screen": {
+                    "character_pose": "praying",
+                    "text": "I love that. The world is incredibly loud right now. Let's find some quiet space for you today."
+                }
+            },
+            {
+                "text": "Honestly, I'm just exploring.",
+                "icon": "compass",
+                "reaction_screen": {
+                    "character_pose": "intrigued",
+                    "text": "Curiosity is the best place to start! Zero pressure, zero judgment,just exploring the greatest story ever told."
+                }
+            }
+        ]
+    },
+    {
+        "step": "faith_experience",
+        "type": "question_single_choice",
+        "character_pose": "thinking",
+        "text": "So, what's your background with faith?",
+        "options": [
+            {
+                "text": "Brand new to this",
+                "icon": "sprout",
+                "reaction_screen": {
+                    "character_pose": "extatic_jump",
+                    "text": "I love a fresh start! Zero pressure and no confusing church jargon here, promise."
+                }
+            },
+            {
+                "text": "Grew up with it, but drifted",
+                "icon": "wind",
+                "reaction_screen": {
+                    "character_pose": "waving",
+                    "text": "Welcome back! Life gets crazy, but we're going to take it one easy step at a time."
+                }
+            },
+            {
+                "text": "I check in every now and then",
+                "icon": "calendar",
+                "reaction_screen": {
+                    "character_pose": "muscular",
+                    "text": "Perfect. We're going to turn 'every now and then' into a super easy, fun daily habit."
+                }
+            },
+            {
+                "text": "It's a big part of my life",
+                "icon": "fire",
+                "reaction_screen": {
+                    "character_pose": "amazed",
+                    "text": "Awesome! Even the strongest faith needs daily fuel. Let's dive deeper together."
+                }
+            }
+        ]
+    },
+    {
+        "step": "relationship_status",
+        "type": "question_multiple_choice",
+        "character_pose": "waiting",
+        "text": "And how would you describe your relationship with God right now?",
+        "options": [
+            {
+                "text": "We talk every day.",
+                "icon": "heart",
+                "reaction_screen": {
+                    "character_pose": "extatic_jump",
+                    "text": "That is so beautiful! We're going to add some fun new sparks to your daily routine."
+                }
+            },
+            {
+                "text": "Feeling a bit distant lately.",
+                "icon": "cloud",
+                "reaction_screen": {
+                    "character_pose": "praying",
+                    "text": "That's completely normal. There's no guilt here, just a safe space to reconnect whenever you're ready."
+                }
+            },
+            {
+                "text": "It's... complicated.",
+                "icon": "puzzle",
+                "reaction_screen": {
+                    "character_pose": "thinking",
+                    "text": "Faith can be messy, and that's totally okay. We're just taking baby steps together."
+                }
+            },
+            {
+                "text": "Don't really have one yet.",
+                "icon": "seed",
+                "reaction_screen": {
+                    "character_pose": "waving",
+                    "text": "You are exactly where you need to be! I promise you won't be disappointed."
+                }
+            }
+        ]
+    },
+    {
+        "step": "life_guidance",
+        "type": "question_multiple_choice",
+        "character_pose": "intrigued",
+        "text": "Please tell me, what area of your life could use a little extra light right now?",
+        "options": [
+            {
+                "text": "Dealing with anxiety and stress",
+                "icon": "storm",
+                "reaction_screen": {
+                    "character_pose": "praying",
+                    "text": "Take a deep breath. We're going to find some daily verses that feel like a warm hug for your mind."
+                }
+            },
+            {
+                "text": "Figuring out my purpose",
+                "icon": "map",
+                "reaction_screen": {
+                    "character_pose": "pointing_up",
+                    "text": "It's so easy to feel lost these days. We'll explore the incredible plans laid out for your future."
+                }
+            },
+            {
+                "text": "Letting go of the past",
+                "icon": "leaf",
+                "reaction_screen": {
+                    "character_pose": "waving",
+                    "text": "Grace is a beautiful thing. This is your safe space for fresh starts and moving forward."
+                }
+            },
+            {
+                "text": "Patience and loving others",
+                "icon": "heart_hands",
+                "reaction_screen": {
+                    "character_pose": "pointing_up",
+                    "text": "Relationships are tough! We'll dive into some timeless wisdom on how to love people well."
+                }
+            }
+        ]
+    },
+    {
+        "step": "time_commitment",
+        "type": "question_multiple_choice",
+        "character_pose": "waiting",
+        "text": "Let's talk about consistency. How much time can you hang out with me each day?",
+        "options": [
+            {
+                "text": "3 minutes",
+                "icon": "lightning",
+                "reaction_screen": {
+                    "character_pose": "extatic_jump",
+                    "text": "Love it! Three minutes is totally enough to get a quick spark of light and keep your daily streak alive."
+                }
+            },
+            {
+                "text": "5 minutes",
+                "icon": "coffee",
+                "reaction_screen": {
+                    "character_pose": "waving",
+                    "text": "Five minutes is the sweet spot! Just enough time to sip some coffee, learn something new."
+                }
+            },
+            {
+                "text": "10+ minutes",
+                "icon": "crown",
+                "reaction_screen": {
+                    "character_pose": "intrigued",
+                    "text": "Okay, overachiever! I see you. We are going to dive deep and make some serious progress together."
+                }
+            }
+        ]
+    },
+    {
+        "step": "time_as_christian",
+        "type": "question_multiple_choice",
+        "character_pose": "thinking",
+        "text": "So how long have you been on this faith journey?",
+        "options": [
+            {
+                "text": "Just starting out",
+                "icon": "sprout"
+            },
+            {
+                "text": "A few years",
+                "icon": "sneaker"
+            },
+            {
+                "text": "Most of my life",
+                "icon": "infinity"
+            }
+        ]
+    },
+    {
+        "step": "denomination",
+        "type": "question_multiple_choice",
+        "character_pose": "reading",
+        "text": "And what's your denomination?",
+        "options": [
+            {
+                "text": "Catholic",
+                "icon": "cross"
+            },
+            {
+                "text": "Protestant / Evangelical",
+                "icon": "book"
+            },
+            {
+                "text": "Orthodox",
+                "icon": "candle"
+            },
+            {
+                "text": "Non-denominational",
+                "icon": "people"
+            },
+            {
+                "text": "Not sure / None",
+                "icon": "question_mark"
+            }
+        ]
+    },
+    {
+        "step": "age",
+        "type": "question_multiple_choice",
+        "character_pose": "waiting",
+        "text": "Also, how old are you? (Helps me tailor the vibe)",
+        "options": [
+            {
+                "text": "Under 18",
+                "icon": "sparkles"
+            },
+            {
+                "text": "18 - 24",
+                "icon": "graduation_cap"
+            },
+            {
+                "text": "25 - 34",
+                "icon": "briefcase"
+            },
+            {
+                "text": "35+",
+                "icon": "star"
+            }
+        ]
+    },
+    {
+        "step": "gender",
+        "type": "question_multiple_choice",
+        "character_pose": "idle",
+        "text": "And what's your gender?",
+        "options": [
+            {
+                "text": "Male",
+                "icon": "male"
+            },
+            {
+                "text": "Female",
+                "icon": "female"
+            },
+            {
+                "text": "Prefer not to say",
+                "icon": "lock"
+            }
+        ]
+    },
+    {
+        "step": "acquisition_source",
+        "type": "question_multiple_choice",
+        "character_pose": "intrigued",
+        "text": "Last question! How did you find me?",
+        "options": [
+            {
+                "text": "TikTok",
+                "icon": "phone"
+            },
+            {
+                "text": "Instagram",
+                "icon": "phone"
+            },
+            {
+                "text": "YouTube",
+                "icon": "phone"
+            },
+            {
+                "text": "A friend told me",
+                "icon": "chat"
+            },
+            {
+                "text": "On The App Store",
+                "icon": "search"
+            },
+            {
+                "text": "Other",
+                "icon": "ufo"
+            }
+        ]
+    },
+    {
+        "type": "reaction_screen",
+        "character_pose": "intrigued",
+        "text": "Perfect! Now let's get started!"
+    }
+]

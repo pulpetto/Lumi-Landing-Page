@@ -1,0 +1,72 @@
+[
+    {
+        "id": "item_001",
+        "name": "Top Hat",
+        "category": "hats",
+        "price": 100,
+        "asset_path": "assets/rive/sanctuary/items/tophat.riv"
+    },
+    {
+        "id": "item_002",
+        "name": "Halo Ring",
+        "category": "hats",
+        "price": 700,
+        "asset_path": "assets/rive/sanctuary/items/halo_ring.riv"
+    },
+    {
+        "id": "item_003",
+        "name": "Crown",
+        "category": "hats",
+        "price": 1200,
+        "asset_path": "assets/rive/sanctuary/items/crown.riv"
+    },
+    {
+        "id": "item_004",
+        "name": "Red Glasses",
+        "category": "glasses",
+        "price": 50,
+        "asset_path": "assets/rive/sanctuary/items/red_glasses.riv"
+    },
+    {
+        "id": "item_005",
+        "name": "Sunglasses",
+        "category": "glasses",
+        "price": 250,
+        "asset_path": "assets/rive/sanctuary/items/sunglasses.riv"
+    },
+    {
+        "id": "item_006",
+        "name": "Monocle",
+        "category": "glasses",
+        "price": 600,
+        "asset_path": "assets/rive/sanctuary/items/monocle.riv"
+    },
+    {
+        "id": "item_007",
+        "name": "Scarf",
+        "category": "torso",
+        "price": 300,
+        "asset_path": "assets/rive/sanctuary/items/scarf.riv"
+    },
+    {
+        "id": "item_008",
+        "name": "Chain",
+        "category": "torso",
+        "price": 500,
+        "asset_path": "assets/rive/sanctuary/items/chain.riv"
+    },
+    {
+        "id": "item_009",
+        "name": "Suit",
+        "category": "torso",
+        "price": 1000,
+        "asset_path": "assets/rive/sanctuary/items/suit.riv"
+    },
+    {
+        "id": "item_010",
+        "name": "Diamond Crown",
+        "category": "hats",
+        "price": "SUPER",
+        "asset_path": "assets/rive/sanctuary/items/diamond_crown.riv"
+    }
+]

@@ -1,0 +1,32 @@
+{
+    "economy": {
+        "correct_question_xp": 15,
+        "correct_question_talents": 5,
+        "wrong_question_xp": 0,
+        "wrong_question_talents": 0,
+        "finished_lesson_xp": 50,
+        "finished_lesson_talents": 35,
+        "all_questions_correct_bonus_xp": 5,
+        "all_questions_correct_bonus_talents": 10,
+        "streak_bonus_xp": 10,
+        "long_streak_bonus_xp": 20,
+        "long_streak_threshold": 7,
+        "pouch_xp_base": 150,
+        "pouch_xp_per_lesson": 30,
+        "pouch_talents_base": 100,
+        "pouch_talents_per_lesson": 15,
+        "chest_xp_per_act": 200,
+        "chest_talents_per_act": 100,
+        "bible_xp_per_chapter": 15,
+        "bible_talents_per_chapter": 5,
+        "bible_xp_per_book": 200,
+        "bible_talents_per_book": 50
+    },
+    "audio": {
+        "sfx_correct": "correct_sound.mp3",
+        "sfx_wrong": "error_sound.mp3",
+        "sfx_lesson_complete": "sfx_fanfare.mp3",
+        "sfx_button_tap": "sfx_pop.mp3",
+        "bg_music": "birds_heaven_ambient.mp3"
+    }
+}

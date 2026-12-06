@@ -4,18 +4,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lumi - Bible for Short Attention Span</title>
+    <title>Lumi – Finally understand the Bible, a few minutes a day</title>
     <link rel="icon" type="image/svg+xml" href="assets/app_icon.svg">
-    <meta name="description" content="Lumi: Learn about the story and see how it relates to you.">
+    <meta name="description" content="Lumi turns the Bible's biggest stories into short, playful lessons you'll actually finish, and shows you what each one means for your life today.">
+    <meta property="og:title" content="Lumi – Finally understand the Bible, a few minutes a day">
+    <meta property="og:description" content="Short, playful Bible stories you'll actually finish, and what each one means for your life today.">
+    <meta property="og:image" content="assets/app_icon.png">
+    <meta name="theme-color" content="#182130">
+
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
+        document.documentElement.classList.add('js');
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
                         brand: '#00D9FF',
                         darkBg: '#182130',
+                        card: '#1E293B',
+                        line: '#2B3A52',
+                        sun: '#FBBF24',
+                        beak: '#FB923C',
                     },
                     fontFamily: {
                         nunito: ['Nunito', 'sans-serif'],
@@ -29,101 +39,422 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
     <style>
+        /* Clip decorative glows that are wider than the screen, so phones don't lay the page out wider than the viewport */
+        html { scroll-behavior: smooth; overflow-x: clip; }
         body {
             font-family: 'Nunito', sans-serif;
             background-color: #182130;
             color: #ffffff;
         }
+
+        /* Soft starfield + glow behind the page */
+        .sky {
+            background-image:
+                radial-gradient(1.5px 1.5px at 12% 18%, rgba(255,255,255,.55), transparent 60%),
+                radial-gradient(1px 1px at 28% 72%, rgba(255,255,255,.35), transparent 60%),
+                radial-gradient(1.5px 1.5px at 46% 34%, rgba(255,255,255,.4), transparent 60%),
+                radial-gradient(1px 1px at 63% 12%, rgba(255,255,255,.5), transparent 60%),
+                radial-gradient(1.5px 1.5px at 78% 58%, rgba(255,255,255,.35), transparent 60%),
+                radial-gradient(1px 1px at 89% 26%, rgba(255,255,255,.45), transparent 60%),
+                radial-gradient(1px 1px at 6% 52%, rgba(255,255,255,.3), transparent 60%),
+                radial-gradient(1.5px 1.5px at 54% 88%, rgba(255,255,255,.3), transparent 60%);
+        }
+
+        .text-gradient {
+            background: linear-gradient(92deg, #00D9FF 0%, #7DEBFF 55%, #FBBF24 110%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .glow { box-shadow: 0 0 0 1px rgba(0,217,255,.35), 0 10px 40px -10px rgba(0,217,255,.55); }
+
+        /* Floating UI chips around the hero phones */
+        @keyframes floaty { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-10px) } }
+        .float-a { animation: floaty 6s ease-in-out infinite; }
+        .float-b { animation: floaty 7s ease-in-out -2s infinite; }
+        .float-c { animation: floaty 8s ease-in-out -4s infinite; }
+
+        @keyframes wave { 0%,100% { transform: rotate(0deg) } 25% { transform: rotate(-6deg) } 75% { transform: rotate(4deg) } }
+        .wave { transform-origin: 50% 90%; animation: wave 3.2s ease-in-out infinite; }
+
+        /* Scroll reveal */
+        .js .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+        .js .reveal.is-visible { opacity: 1; transform: none; }
+        .reveal[data-delay="1"] { transition-delay: .08s; }
+        .reveal[data-delay="2"] { transition-delay: .16s; }
+        .reveal[data-delay="3"] { transition-delay: .24s; }
+
+        /* Short phones (e.g. iPhone SE): trim the hero so the app preview shows without scrolling */
+        @media (max-width: 1023px) and (max-height: 620px) {
+            .hero { padding-top: 5rem !important; }
+            .hero-eyebrow { display: none !important; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            .float-a, .float-b, .float-c, .wave { animation: none; }
+            .js .reveal { opacity: 1; transform: none; transition: none; }
+        }
     </style>
 </head>
 
-<body class="min-h-screen flex flex-col items-center overflow-x-hidden selection:bg-brand selection:text-darkBg">
+<body class="min-h-screen overflow-x-hidden antialiased selection:bg-brand selection:text-darkBg">
 
-    <!-- Top App Bar -->
-    <header class="w-full flex justify-center items-center py-8">
-        <img src="assets/silhouette.svg" alt="Lumi Silhouette" class="h-7 w-7 mr-2">
-        <h1 class="text-3xl font-extrabold tracking-wide text-brand">Lumi</h1>
+    <!-- ============ NAV ============ -->
+    <header id="nav" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 sm:h-20 flex items-center justify-between">
+            <a href="#top" class="flex items-center gap-2" aria-label="Lumi home">
+                <img src="assets/silhouette.svg" alt="" class="h-7 w-7">
+                <span class="text-2xl sm:text-3xl font-extrabold tracking-wide text-brand">Lumi</span>
+            </a>
+            <div class="flex items-center gap-2 sm:gap-3">
+            <a href="app/"
+                class="inline-flex items-center gap-1.5 text-white font-extrabold text-sm sm:text-base px-3 sm:px-4 py-2.5 rounded-full border border-white/15 hover:border-brand/60 hover:text-brand active:scale-95 transition">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.02-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14z"/></svg>
+                <span class="hidden sm:inline">Play on web</span><span class="sm:hidden">Play</span>
+            </a>
+            <a href="#download"
+                class="inline-flex items-center gap-2 bg-brand text-darkBg font-extrabold text-sm sm:text-base px-4 sm:px-5 py-2.5 rounded-full hover:brightness-110 active:scale-95 transition">
+                Get Lumi
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+            </a>
+            </div>
+        </div>
     </header>
 
-    <!-- Main Content -->
-    <main class="flex-grow flex flex-col items-center w-full px-6 text-center max-w-5xl mx-auto">
+    <main id="top">
 
-        <!-- Phones Image -->
-        <div class="mt-4 mb-10 w-full max-w-[280px] sm:max-w-sm md:max-w-md relative">
-            <div class="absolute inset-0 bg-brand/20 blur-[100px] rounded-full z-0 pointer-events-none"></div>
-            <img src="assets/phones.png" alt="Lumi App Screenshots" class="w-full h-auto relative z-10 drop-shadow-2xl">
-        </div>
+        <!-- ============ HERO ============ -->
+        <section class="hero relative sky pt-24 sm:pt-36 pb-16 sm:pb-28">
+            <div class="pointer-events-none absolute -top-40 left-1/2 -translate-x-1/2 w-[900px] h-[600px] bg-brand/10 blur-[120px] rounded-full"></div>
 
-        <!-- Headline -->
-        <h2 class="text-4xl md:text-5xl font-black mb-12 leading-tight tracking-tight max-w-2xl">
-            Bible for Short Attention Span.
-        </h2>
+            <div class="relative max-w-6xl mx-auto px-5 sm:px-8 grid lg:grid-cols-[1.3fr_1fr] gap-8 sm:gap-12 lg:gap-x-10 lg:gap-y-8 items-center">
 
-        <!-- Store Buttons -->
-        <div class="flex flex-row gap-3 sm:gap-4 mb-16 w-full max-w-lg justify-center mx-auto">
-            <!-- App Store Button -->
-            <a href="#"
-                class="flex flex-1 items-center justify-center bg-black text-white border border-gray-700 px-2 sm:px-5 py-2.5 rounded-2xl hover:bg-gray-800 active:scale-95 active:opacity-80 transition shadow-xl group">
-                <svg class="w-6 h-6 sm:w-8 sm:h-8 mr-2 sm:mr-3 group-hover:scale-105 transition-transform"
-                    viewBox="0 0 384 512" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                    <path
-                        d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z" />
-                </svg>
-                <div class="text-left">
-                    <div class="text-[11px] leading-[1] font-semibold tracking-wide text-gray-300">Download on the</div>
-                    <div class="text-[20px] font-bold leading-[1.1] mt-0.5">App Store</div>
+                <!-- Copy -->
+                <div class="text-center lg:text-left lg:col-start-1 lg:row-start-1 lg:self-end">
+                    <span class="hero-eyebrow inline-flex items-center gap-2 text-brand bg-brand/10 border border-brand/25 text-xs sm:text-sm font-bold px-3.5 py-1.5 rounded-full mb-4 sm:mb-6">
+                        <span class="w-1.5 h-1.5 rounded-full bg-brand"></span>
+                        Tried the Bible and gave up? Start here.
+                    </span>
+
+                    <h1 class="text-[2.35rem] leading-[1.05] sm:text-[3.4rem] lg:text-5xl xl:text-[3.6rem] font-black tracking-tight mb-4 sm:mb-6">
+                        Finally get<br class="sm:hidden"> the Bible.
+                        <span class="block text-gradient pb-1">A few minutes<br class="sm:hidden"> a day.</span>
+                    </h1>
+
+                    <p class="text-base sm:text-xl text-slate-300 leading-relaxed max-w-xl mx-auto lg:mx-0 mb-6 sm:mb-9">
+                        Lumi turns the Bible's biggest stories into short, playful lessons
+                        <span class="text-white font-bold">you'll actually finish</span>, and shows you what each one
+                        means for your life today.
+                    </p>
+
+                    <!-- Store Buttons -->
+                    <div class="flex flex-row gap-3 sm:gap-4 w-full max-w-md mx-auto lg:mx-0">
+                        <a href="#" class="store-btn flex flex-1 items-center justify-center bg-black text-white border border-slate-700 px-2 sm:px-5 py-3 rounded-2xl hover:border-brand/60 hover:-translate-y-0.5 active:scale-95 transition shadow-xl group">
+                            <svg class="w-6 h-6 sm:w-8 sm:h-8 mr-2 sm:mr-3 group-hover:scale-105 transition-transform" viewBox="0 0 384 512" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z" />
+                            </svg>
+                            <div class="text-left">
+                                <div class="text-[11px] leading-[1] font-semibold tracking-wide text-gray-300">Download on the</div>
+                                <div class="text-[19px] sm:text-[20px] font-bold leading-[1.1] mt-0.5 whitespace-nowrap">App Store</div>
+                            </div>
+                        </a>
+                        <a href="#" class="store-btn flex flex-1 items-center justify-center bg-black text-white border border-slate-700 px-2 sm:px-5 py-3 rounded-2xl hover:border-brand/60 hover:-translate-y-0.5 active:scale-95 transition shadow-xl group">
+                            <svg class="w-5 h-5 sm:w-7 sm:h-7 mr-2 sm:mr-3.5 ml-0.5 sm:ml-1 group-hover:scale-105 transition-transform" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1z" fill="#34A853" />
+                                <path d="M47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0z" fill="#4285F4" />
+                                <path d="M472.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8z" fill="#FBBC04" />
+                                <path d="M104.6 499l280.8-161.2-60.1-60.1L104.6 499z" fill="#EA4335" />
+                            </svg>
+                            <div class="text-left">
+                                <div class="text-[11px] leading-[1] font-semibold tracking-wide text-gray-300">GET IT ON</div>
+                                <div class="text-[18px] sm:text-[19px] font-bold leading-[1.1] mt-0.5 whitespace-nowrap">Google Play</div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Web version -->
+                    <a href="app/" class="web-btn mt-3 sm:mt-4 flex w-full max-w-md mx-auto lg:mx-0 items-center justify-center gap-2.5 bg-brand text-darkBg font-extrabold text-base sm:text-lg px-5 py-3.5 rounded-2xl glow hover:brightness-110 hover:-translate-y-0.5 active:scale-95 transition">
+                        <svg class="w-5 h-5 sm:w-6 sm:h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.02-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14z"/></svg>
+                        <span class="whitespace-nowrap">Play in your browser</span>
+                        <span class="hidden min-[380px]:inline font-bold text-darkBg/70 text-sm whitespace-nowrap">· no download</span>
+                    </a>
+
                 </div>
-            </a>
 
-            <!-- Google Play Button -->
-            <a href="#"
-                class="flex flex-1 items-center justify-center bg-black text-white border border-gray-700 px-2 sm:px-5 py-2.5 rounded-2xl hover:bg-gray-800 active:scale-95 active:opacity-80 transition shadow-xl group">
-                <svg class="w-5 h-5 sm:w-7 sm:h-7 mr-2 sm:mr-3.5 ml-0.5 sm:ml-1 group-hover:scale-105 transition-transform"
-                    viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1z" fill="#34A853" />
-                    <path d="M47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0z"
-                        fill="#4285F4" />
-                    <path d="M472.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8z"
-                        fill="#FBBC04" />
-                    <path d="M104.6 499l280.8-161.2-60.1-60.1L104.6 499z" fill="#EA4335" />
-                </svg>
-                <div class="text-left">
-                    <div class="text-[11px] leading-[1] font-semibold tracking-wide text-gray-300">GET IT ON</div>
-                    <div class="text-[19px] font-bold leading-[1.1] mt-0.5">Google Play</div>
+                <!-- Visual -->
+                <div class="relative mx-auto w-full max-w-[340px] sm:max-w-[420px] -mt-2 sm:mt-0 lg:col-start-2 lg:row-start-1 lg:row-span-2">
+                    <div class="absolute inset-6 bg-brand/25 blur-[90px] rounded-full"></div>
+                    <img src="assets/phones.png" alt="Lumi app: an illustrated Genesis story told by Lumi the bird, and a level path with stars" class="relative z-10 w-full h-auto drop-shadow-2xl">
+
+                    <!-- Floating chips -->
+                    <div class="float-a absolute z-20 -left-3 sm:-left-10 top-[14%] bg-card/95 backdrop-blur border border-line rounded-2xl px-3.5 py-2.5 shadow-2xl flex items-center gap-2.5">
+                        <span class="grid place-items-center w-8 h-8 rounded-xl bg-beak/15 text-beak">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c1 3.5 5 5.5 5 10.5A5 5 0 0 1 7 12.5c0-2 1-3.5 2-4.5.3 1.6 1.2 2.6 2.2 3C10.6 8 11 4.8 12 2z"/></svg>
+                        </span>
+                        <div class="leading-tight text-left">
+                            <div class="text-sm font-extrabold">7-day streak</div>
+                            <div class="text-[11px] text-slate-400 font-semibold">Keep it going!</div>
+                        </div>
+                    </div>
+
+                    <div class="float-b absolute z-20 -right-2 sm:-right-8 top-[48%] bg-card/95 backdrop-blur border border-line rounded-2xl px-3.5 py-2.5 shadow-2xl">
+                        <div class="flex gap-0.5 text-sun mb-1">
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg>
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg>
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg>
+                        </div>
+                        <div class="text-sm font-extrabold leading-tight">Creation: done</div>
+                    </div>
+
+                    <div class="float-c absolute z-20 left-2 sm:-left-4 bottom-[6%] bg-card/95 backdrop-blur border border-line rounded-2xl px-3.5 py-2.5 shadow-2xl max-w-[210px] text-left">
+                        <div class="text-[11px] font-bold uppercase tracking-wider text-brand mb-0.5">Today's takeaway</div>
+                        <div class="text-sm font-bold leading-snug">You were made on purpose, for a purpose.</div>
+                    </div>
                 </div>
-            </a>
-        </div>
 
-        <!-- Text Bubble -->
-        <div
-            class="relative bg-[#1E293B] text-white border border-[#334155] text-lg md:text-xl font-bold px-8 py-5 rounded-3xl mb-4 max-w-sm mx-auto">
-            Learn about the Bible stories and see how they relate to you!
-            <!-- Bubble arrow border (outer) -->
-            <div
-                class="absolute w-0 h-0 border-l-[15px] border-r-[15px] border-t-[17px] border-l-transparent border-r-transparent border-t-[#334155] left-1/2 transform -translate-x-1/2 -bottom-[17px]">
+                <!-- Reassurance (sits under the app preview on mobile, under the buttons on desktop) -->
+                <ul class="lg:col-start-1 lg:row-start-2 lg:self-start flex flex-wrap justify-center lg:justify-start gap-x-6 gap-y-2 text-sm font-semibold text-slate-400">
+                    <li class="flex items-center gap-1.5"><svg class="w-4 h-4 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Made for total beginners</li>
+                    <li class="flex items-center gap-1.5"><svg class="w-4 h-4 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>One short story at a time</li>
+                    <li class="flex items-center gap-1.5"><svg class="w-4 h-4 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>A habit that sticks</li>
+                </ul>
             </div>
-            <!-- Bubble arrow (inner) -->
-            <div
-                class="absolute w-0 h-0 border-l-[14px] border-r-[14px] border-t-[16px] border-l-transparent border-r-transparent border-t-[#1E293B] left-1/2 transform -translate-x-1/2 -bottom-[15px]">
-            </div>
-        </div>
+        </section>
 
-        <!-- Pointing Up SVG -->
-        <div class="mt-4 mb-16">
-            <img src="assets/pointing_up.svg" alt="Pointing up to the bubble" class="w-48 h-48 object-contain">
-        </div>
+        <!-- ============ PROBLEM ============ -->
+        <section class="relative py-20 sm:py-28 border-t border-white/5">
+            <div class="max-w-5xl mx-auto px-5 sm:px-8 text-center">
+                <p class="reveal text-brand font-extrabold uppercase tracking-[0.18em] text-xs sm:text-sm mb-4">Sound familiar?</p>
+                <h2 class="reveal text-3xl sm:text-5xl font-black tracking-tight leading-tight max-w-3xl mx-auto mb-14">
+                    You meant to read the Bible. Then life (and Leviticus) happened.
+                </h2>
+
+                <div class="grid sm:grid-cols-3 gap-4 sm:gap-5 text-left">
+                    <figure class="reveal bg-card border border-line rounded-3xl p-6 sm:p-7" data-delay="1">
+                        <div class="text-4xl font-black text-beak leading-none mb-3">“</div>
+                        <blockquote class="text-lg font-bold leading-snug">I start strong in Genesis, and I've quit by the second week.</blockquote>
+                    </figure>
+                    <figure class="reveal bg-card border border-line rounded-3xl p-6 sm:p-7" data-delay="2">
+                        <div class="text-4xl font-black text-beak leading-none mb-3">“</div>
+                        <blockquote class="text-lg font-bold leading-snug">I read the words, but I have no idea what's actually going on.</blockquote>
+                    </figure>
+                    <figure class="reveal bg-card border border-line rounded-3xl p-6 sm:p-7" data-delay="3">
+                        <div class="text-4xl font-black text-beak leading-none mb-3">“</div>
+                        <blockquote class="text-lg font-bold leading-snug">It feels like homework, not something that's for me.</blockquote>
+                    </figure>
+                </div>
+
+                <p class="reveal mt-14 text-xl sm:text-2xl font-extrabold text-slate-300 max-w-2xl mx-auto leading-snug">
+                    That isn't a willpower problem. It's a format problem.
+                    <span class="text-white">So we changed the format.</span>
+                </p>
+            </div>
+        </section>
+
+        <!-- ============ OUTCOMES ============ -->
+        <section class="relative sky py-20 sm:py-28 bg-gradient-to-b from-transparent via-[#152033] to-transparent">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8">
+                <div class="text-center mb-14">
+                    <p class="reveal text-brand font-extrabold uppercase tracking-[0.18em] text-xs sm:text-sm mb-4">What changes with Lumi</p>
+                    <h2 class="reveal text-3xl sm:text-5xl font-black tracking-tight leading-tight max-w-3xl mx-auto">
+                        You get more out of it than another checked box.
+                    </h2>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-5">
+                    <article class="reveal group bg-card/80 border border-line rounded-3xl p-7 sm:p-9 hover:border-brand/50 transition-colors" data-delay="1">
+                        <div class="w-12 h-12 rounded-2xl bg-brand/15 text-brand grid place-items-center mb-5">
+                            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+                        </div>
+                        <h3 class="text-2xl font-black mb-2">Finally understand the big story</h3>
+                        <p class="text-slate-300 text-lg leading-relaxed">Stop piecing together random verses. Go through the Bible one story at a time and see how it all connects, from the very first page.</p>
+                    </article>
+
+                    <article class="reveal group bg-card/80 border border-line rounded-3xl p-7 sm:p-9 hover:border-brand/50 transition-colors" data-delay="2">
+                        <div class="w-12 h-12 rounded-2xl bg-beak/15 text-beak grid place-items-center mb-5">
+                            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c1 3.5 5 5.5 5 10.5A5 5 0 0 1 7 12.5c0-2 1-3.5 2-4.5.3 1.6 1.2 2.6 2.2 3C10.6 8 11 4.8 12 2z"/></svg>
+                        </div>
+                        <h3 class="text-2xl font-black mb-2">Actually stick with it</h3>
+                        <p class="text-slate-300 text-lg leading-relaxed">Each story takes minutes, not an hour. Streaks and levels give you a reason to come back tomorrow, and nothing to feel guilty about.</p>
+                    </article>
+
+                    <article class="reveal group bg-card/80 border border-line rounded-3xl p-7 sm:p-9 hover:border-brand/50 transition-colors" data-delay="1">
+                        <div class="w-12 h-12 rounded-2xl bg-sun/15 text-sun grid place-items-center mb-5">
+                            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+                        </div>
+                        <h3 class="text-2xl font-black mb-2">See what it means for you</h3>
+                        <p class="text-slate-300 text-lg leading-relaxed">Every story ends with what it has to do with your life right now: your choices, your worries, your relationships.</p>
+                    </article>
+
+                    <article class="reveal group bg-card/80 border border-line rounded-3xl p-7 sm:p-9 hover:border-brand/50 transition-colors" data-delay="2">
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-400/15 text-emerald-300 grid place-items-center mb-5">
+                            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>
+                        </div>
+                        <h3 class="text-2xl font-black mb-2">Look forward to it</h3>
+                        <p class="text-slate-300 text-lg leading-relaxed">Lumi tells each story with warmth, color and a bit of humor, so your time with the Bible feels like a highlight of the day, not a chore.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ BEFORE / AFTER ============ -->
+        <section class="py-20 sm:py-28">
+            <div class="max-w-5xl mx-auto px-5 sm:px-8">
+                <h2 class="reveal text-center text-3xl sm:text-5xl font-black tracking-tight leading-tight max-w-3xl mx-auto mb-14">
+                    Same Bible. <span class="text-gradient">A whole new experience.</span>
+                </h2>
+
+                <div class="grid md:grid-cols-2 gap-5">
+                    <div class="reveal rounded-3xl p-7 sm:p-9 bg-white/[0.02] border border-white/10" data-delay="1">
+                        <div class="text-sm font-extrabold uppercase tracking-[0.15em] text-slate-500 mb-6">On your own</div>
+                        <ul class="space-y-4 text-lg text-slate-400 font-semibold">
+                            <li class="flex gap-3"><span class="mt-1 shrink-0 w-6 h-6 rounded-full bg-white/5 grid place-items-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span>Dense pages with no context</li>
+                            <li class="flex gap-3"><span class="mt-1 shrink-0 w-6 h-6 rounded-full bg-white/5 grid place-items-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span>Reading plans you fall behind on</li>
+                            <li class="flex gap-3"><span class="mt-1 shrink-0 w-6 h-6 rounded-full bg-white/5 grid place-items-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span>“What does this have to do with me?”</li>
+                            <li class="flex gap-3"><span class="mt-1 shrink-0 w-6 h-6 rounded-full bg-white/5 grid place-items-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span>Quietly giving up after a few days</li>
+                        </ul>
+                    </div>
+
+                    <div class="reveal relative rounded-3xl p-7 sm:p-9 bg-gradient-to-br from-[#0E3446] to-card border border-brand/40 glow" data-delay="2">
+                        <img src="assets/silhouette.svg" alt="" class="absolute top-6 right-6 w-8 h-8 opacity-90">
+                        <div class="text-sm font-extrabold uppercase tracking-[0.15em] text-brand mb-6">With Lumi</div>
+                        <ul class="space-y-4 text-lg font-bold">
+                            <li class="flex gap-3"><span class="mt-1 shrink-0 w-6 h-6 rounded-full bg-brand text-darkBg grid place-items-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>Short stories in plain, playful language</li>
+                            <li class="flex gap-3"><span class="mt-1 shrink-0 w-6 h-6 rounded-full bg-brand text-darkBg grid place-items-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>A path you finish, one level at a time</li>
+                            <li class="flex gap-3"><span class="mt-1 shrink-0 w-6 h-6 rounded-full bg-brand text-darkBg grid place-items-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>A takeaway for your life in every story</li>
+                            <li class="flex gap-3"><span class="mt-1 shrink-0 w-6 h-6 rounded-full bg-brand text-darkBg grid place-items-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>A daily habit you look forward to</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ HOW IT WORKS ============ -->
+        <section class="py-20 sm:py-28 border-t border-white/5">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8">
+                <div class="text-center mb-14">
+                    <p class="reveal text-brand font-extrabold uppercase tracking-[0.18em] text-xs sm:text-sm mb-4">How it works</p>
+                    <h2 class="reveal text-3xl sm:text-5xl font-black tracking-tight leading-tight">Start your first story tonight.</h2>
+                </div>
+
+                <ol class="grid md:grid-cols-3 gap-5">
+                    <li class="reveal bg-card border border-line rounded-3xl p-7 sm:p-8" data-delay="1">
+                        <div class="w-11 h-11 rounded-full bg-brand text-darkBg font-black text-xl grid place-items-center mb-5">1</div>
+                        <h3 class="text-xl font-black mb-2">Download Lumi</h3>
+                        <p class="text-slate-300 text-lg leading-relaxed">On iPhone or Android. No study guide, no background knowledge needed.</p>
+                    </li>
+                    <li class="reveal bg-card border border-line rounded-3xl p-7 sm:p-8" data-delay="2">
+                        <div class="w-11 h-11 rounded-full bg-brand text-darkBg font-black text-xl grid place-items-center mb-5">2</div>
+                        <h3 class="text-xl font-black mb-2">Follow the story</h3>
+                        <p class="text-slate-300 text-lg leading-relaxed">Lumi the bird walks you through it, one short, illustrated scene at a time.</p>
+                    </li>
+                    <li class="reveal bg-card border border-line rounded-3xl p-7 sm:p-8" data-delay="3">
+                        <div class="w-11 h-11 rounded-full bg-brand text-darkBg font-black text-xl grid place-items-center mb-5">3</div>
+                        <h3 class="text-xl font-black mb-2">Take it into your day</h3>
+                        <p class="text-slate-300 text-lg leading-relaxed">Leave with one simple idea that changes how you see your day, then come back tomorrow for the next one.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ============ FINAL CTA ============ -->
+        <section id="download" class="relative sky px-5 sm:px-8 pt-10 pb-24 sm:pb-32 scroll-mt-20">
+            <div class="reveal relative max-w-5xl mx-auto overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-[#0F3A4F] via-[#14283C] to-[#182130] border border-brand/30 px-4 sm:px-14 py-14 sm:py-16">
+                <div class="pointer-events-none absolute -right-24 -top-24 w-96 h-96 bg-brand/20 blur-[100px] rounded-full"></div>
+
+                <div class="relative grid md:grid-cols-[1fr_auto] gap-10 items-center">
+                    <div class="text-center md:text-left">
+                        <h2 class="text-3xl sm:text-5xl font-black tracking-tight leading-tight mb-4">
+                            The story's been waiting for you.
+                        </h2>
+                        <p class="text-lg sm:text-xl text-slate-300 mb-9 max-w-lg mx-auto md:mx-0">
+                            Download Lumi and finish your first Bible story today. It takes less time than your coffee.
+                        </p>
+
+                        <div class="flex flex-row gap-3 sm:gap-4 w-full max-w-md mx-auto md:mx-0">
+                            <a href="#" class="store-btn flex flex-1 items-center justify-center bg-black text-white border border-slate-700 px-2 sm:px-5 py-3 rounded-2xl hover:border-brand/60 hover:-translate-y-0.5 active:scale-95 transition shadow-xl group">
+                                <svg class="w-6 h-6 sm:w-8 sm:h-8 mr-2 sm:mr-3 group-hover:scale-105 transition-transform" viewBox="0 0 384 512" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                    <path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z" />
+                                </svg>
+                                <div class="text-left">
+                                    <div class="text-[11px] leading-[1] font-semibold tracking-wide text-gray-300">Download on the</div>
+                                    <div class="text-[19px] sm:text-[20px] font-bold leading-[1.1] mt-0.5 whitespace-nowrap">App Store</div>
+                                </div>
+                            </a>
+                            <a href="#" class="store-btn flex flex-1 items-center justify-center bg-black text-white border border-slate-700 px-2 sm:px-5 py-3 rounded-2xl hover:border-brand/60 hover:-translate-y-0.5 active:scale-95 transition shadow-xl group">
+                                <svg class="w-5 h-5 sm:w-7 sm:h-7 mr-2 sm:mr-3.5 ml-0.5 sm:ml-1 group-hover:scale-105 transition-transform" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                    <path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1z" fill="#34A853" />
+                                    <path d="M47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0z" fill="#4285F4" />
+                                    <path d="M472.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8z" fill="#FBBC04" />
+                                    <path d="M104.6 499l280.8-161.2-60.1-60.1L104.6 499z" fill="#EA4335" />
+                                </svg>
+                                <div class="text-left">
+                                    <div class="text-[11px] leading-[1] font-semibold tracking-wide text-gray-300">GET IT ON</div>
+                                    <div class="text-[18px] sm:text-[19px] font-bold leading-[1.1] mt-0.5 whitespace-nowrap">Google Play</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Web version -->
+                        <a href="app/" class="web-btn mt-3 sm:mt-4 flex w-full max-w-md mx-auto md:mx-0 items-center justify-center gap-2.5 bg-brand text-darkBg font-extrabold text-base sm:text-lg px-5 py-3.5 rounded-2xl glow hover:brightness-110 hover:-translate-y-0.5 active:scale-95 transition">
+                            <svg class="w-5 h-5 sm:w-6 sm:h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.02-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14z"/></svg>
+                            <span class="whitespace-nowrap">Play in your browser</span>
+                            <span class="hidden min-[380px]:inline font-bold text-darkBg/70 text-sm whitespace-nowrap">· no download</span>
+                        </a>
+                    </div>
+
+                    <!-- Mascot -->
+                    <div class="flex flex-col items-center order-first md:order-none">
+                        <div class="relative bg-white text-darkBg text-base sm:text-lg font-extrabold px-5 py-3 rounded-2xl shadow-xl mb-3">
+                            See you in Genesis!
+                            <span class="absolute left-1/2 -translate-x-1/2 -bottom-2 w-4 h-4 bg-white rotate-45 rounded-[3px]"></span>
+                        </div>
+                        <img src="assets/pointing_up.svg" alt="Lumi the bird waving" class="wave w-36 h-36 sm:w-48 sm:h-48 object-contain">
+                    </div>
+                </div>
+            </div>
+        </section>
 
     </main>
 
-    <!-- Footer -->
-    <footer
-        class="w-full flex flex-col sm:flex-row justify-center items-center gap-6 py-10 pb-16 text-sm text-gray-400 border-t border-gray-800">
-        <a href="#" class="hover:text-brand transition-colors duration-200">Privacy Policy</a>
-        <a href="#" class="hover:text-brand transition-colors duration-200">Terms of Service</a>
-        <a href="mailto:support@thelumi.app"
-            class="hover:text-brand transition-colors duration-200 font-semibold text-gray-300">support@thelumi.app</a>
+    <!-- ============ FOOTER ============ -->
+    <footer class="w-full border-t border-white/10">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-6 text-sm text-slate-400">
+            <a href="#top" class="flex items-center gap-2">
+                <img src="assets/silhouette.svg" alt="" class="h-5 w-5">
+                <span class="text-lg font-extrabold text-brand">Lumi</span>
+            </a>
+            <nav class="flex flex-col sm:flex-row items-center gap-4 sm:gap-6">
+                <a href="#" class="hover:text-brand transition-colors duration-200">Privacy Policy</a>
+                <a href="#" class="hover:text-brand transition-colors duration-200">Terms of Service</a>
+                <a href="mailto:support@thelumi.app" class="hover:text-brand transition-colors duration-200 font-semibold text-slate-300">support@thelumi.app</a>
+            </nav>
+        </div>
     </footer>
 
+    <script>
+        // Nav gets a solid background once you scroll
+        const nav = document.getElementById('nav');
+        const setNav = () => {
+            const scrolled = window.scrollY > 10;
+            nav.classList.toggle('bg-darkBg/85', scrolled);
+            nav.classList.toggle('backdrop-blur-md', scrolled);
+            nav.classList.toggle('border-b', scrolled);
+            nav.classList.toggle('border-white/10', scrolled);
+        };
+        setNav();
+        window.addEventListener('scroll', setNav, { passive: true });
+
+        // Reveal sections as they scroll into view
+        const io = new IntersectionObserver((entries) => {
+            entries.forEach((e) => {
+                if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+            });
+        }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+        document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+    </script>
 </body>
 
 </html>

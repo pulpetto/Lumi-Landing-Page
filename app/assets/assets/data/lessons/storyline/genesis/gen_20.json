@@ -1,0 +1,184 @@
+{
+    "meta": {
+        "id": "gen_20",
+        "title": "The Forgotten Man",
+        "bible_ref": "Genesis 40:1 - 41:40"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "thinking",
+            "text": "Have you ever felt completely forgotten by everyone?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "Like your life is stuck on pause while the rest of the world just keeps moving forward?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "That is exactly where Joseph found himself."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "scared",
+            "text": "He was rotting in an Egyptian dungeon, locked away for a crime he never committed.",
+            "image_asset": "gen_20_01"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "intrigued",
+            "text": "One day, two of the Pharaoh's former officials were thrown into his cell."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scratching",
+            "text": "Both of them had incredibly vivid and disturbing dreams."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "thinking",
+            "text": "What did Joseph do when they told him about these strange dreams?",
+            "options": [
+                {
+                    "text": "Gave them a quick psychology evaluation"
+                },
+                {
+                    "text": "Interpreted the exact meaning and gave the credit to God",
+                    "is_correct": true
+                },
+                {
+                    "text": "Plugged his ears because he had enough of dreams"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yes! He perfectly interpreted both dreams, making it clear that the answers came from God.",
+                    "pose": "pointing_up"
+                },
+                "wrong": {
+                    "text": "Not quite! He actually interpreted both dreams perfectly and gave all the credit to God.",
+                    "pose": "explaining"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "subtle_smile",
+            "text": "Joseph predicted that the cupbearer would be released and get his old job back.",
+            "image_asset": "gen_20_02"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "waiting",
+            "text": "He made one simple request: 'Please, mention me to Pharaoh and get me out of here.'"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "reading_concerned",
+            "text": "The cupbearer was freed, just as predicted. But how long did he forget about Joseph?",
+            "options": [
+                {
+                    "text": "Two days"
+                },
+                {
+                    "text": "Two agonizing years",
+                    "is_correct": true
+                },
+                {
+                    "text": "He never forgot, he freed him instantly"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Sadly, yes. Two whole years of absolute silence and waiting in the dark.",
+                    "pose": "crying"
+                },
+                "wrong": {
+                    "text": "I wish! He actually completely forgot about him for two agonizing years.",
+                    "pose": "dejected"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "Two years of crushing silence."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "It is agonizing when it feels like God has put your life on hold and thrown away the remote."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "But the waiting room is never wasted time."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "shocked",
+            "text": "Suddenly, the Pharaoh himself had a terrifying dream that baffled all his experts.",
+            "image_asset": "gen_20_03"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "extatic_jump",
+            "text": "The cupbearer finally remembered Joseph."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "amazed",
+            "text": "In a matter of hours, Joseph was shaved, dressed, and dragged before the ruler of the known world."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "After Joseph interpreted the dream and laid out a plan to save the kingdom, what did Pharaoh do?",
+            "options": [
+                {
+                    "text": "Gave him a small bag of gold and sent him home"
+                },
+                {
+                    "text": "Made him the second most powerful man in Egypt",
+                    "is_correct": true
+                },
+                {
+                    "text": "Claimed the good ideas as his own"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Exactly. In one single day, he went from a forgotten prisoner to a global leader.",
+                    "pose": "muscular"
+                },
+                "wrong": {
+                    "text": "Nope! He was actually so impressed that he made Joseph the second most powerful man in Egypt.",
+                    "pose": "amazed"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "muscular",
+            "text": "God used those dark, silent years to build the exact character Joseph needed to handle global power.",
+            "image_asset": "gen_20_04"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "Delays are not denials. God is often working quietly in the background when you feel the most forgotten."
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, when I am stuck in the waiting room of life, help me trust that You have not forgotten me. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "shocked",
+            "text": "Joseph has survived and conquered Egypt. But a massive famine is sweeping the globe, and the very men who threw him in the pit are about to walk through his front door."
+        }
+    ]
+}

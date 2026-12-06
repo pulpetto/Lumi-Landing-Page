@@ -1,0 +1,174 @@
+{
+    "meta": {
+        "id": "gen_06",
+        "title": "The Step Into the Unknown",
+        "bible_ref": "Genesis 12:1-20"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "thinking",
+            "text": "Have you ever made a huge, brave decision..."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "...only to completely panic the second things started going wrong?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "That exact emotional whiplash is the story of a man named Abram."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "pointing_up",
+            "text": "God asked him to leave his home and step into the complete unknown.",
+            "image_asset": "gen_06_01"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "shocked",
+            "text": "And against all odds, Abram actually packed up his life and started walking."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "But what do you think happened shortly after he arrived in this promised land?",
+            "options": [
+                {
+                    "text": "A severe famine hit the land",
+                    "is_correct": true
+                },
+                {
+                    "text": "He built a massive stone mansion"
+                },
+                {
+                    "text": "He started a successful camel dealership"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Right. His big leap of faith was immediately met with a harsh reality check.",
+                    "pose": "dejected"
+                },
+                "wrong": {
+                    "text": "I wish! Actually, a brutal famine hit the land, threatening his survival.",
+                    "pose": "scared"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "scared",
+            "text": "Instead of a perfect paradise, Abram faced starvation and completely panicked.",
+            "image_asset": "gen_06_02"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "running",
+            "text": "He immediately fled to Egypt just to survive."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "But he was terrified that the Egyptians would kill him to steal his beautiful wife, Sarai."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "scratching",
+            "text": "How did Abram try to protect himself in this hostile territory?",
+            "options": [
+                {
+                    "text": "He told Sarai to pretend she was his sister",
+                    "is_correct": true
+                },
+                {
+                    "text": "He hired Egyptian mercenaries"
+                },
+                {
+                    "text": "He challenged the Pharaoh to a duel"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yep. He resorted to a half-truth to protect himself at her expense.",
+                    "pose": "crying"
+                },
+                "wrong": {
+                    "text": "Not quite! He actually told his wife to lie and say she was his sister.",
+                    "pose": "shocked"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "dejected",
+            "text": "He lied to save his own skin, letting Pharaoh take Sarai into the royal palace.",
+            "image_asset": "gen_06_03"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "We often do the exact same thing when life gets terrifying."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "We abandon trust, seize control, and end up making a massive mess."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "So how did God respond to Abram jeopardizing the entire plan?",
+            "options": [
+                {
+                    "text": "He revoked the promise and picked someone else"
+                },
+                {
+                    "text": "He intervened to rescue Sarai and keep the promise alive",
+                    "is_correct": true
+                },
+                {
+                    "text": "He made Abram write an apology letter to Pharaoh"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Exactly! God stepped in and protected the promise, even when Abram failed.",
+                    "pose": "extatic_jump"
+                },
+                "wrong": {
+                    "text": "Haha, no! God actually intervened to rescue Sarai and save the promise.",
+                    "pose": "subtle_smile"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "amazed",
+            "text": "God sent plagues on Pharaoh until he deported Abram and gave Sarai back.",
+            "image_asset": "gen_06_04"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "God's call on your life doesn't vanish the second you make a mistake."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "subtle_smile",
+            "text": "His promises rely entirely on His own faithfulness, not on our perfection."
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, when I panic and try to take control, remind me that Your promises depend on Your faithfulness, not my perfection. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "thinking",
+            "text": "Abram was just deported from Egypt in disgrace, but he’s still holding the promise of a nation. How can God build a family out of a liar with a barren wife?"
+        }
+    ]
+}

@@ -1,0 +1,185 @@
+{
+    "meta": {
+        "id": "gen_04",
+        "title": "The Waters Rise",
+        "bible_ref": "Genesis 6:1 - 8:22"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "thinking",
+            "text": "Look at the world's violence. Does God care enough to stop it?"
+        },
+        {
+            "type": "intro",
+            "character_pose": "scared",
+            "text": "You may have looked at the news and thought, 'This world is completely messed up'."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "Like there's so much evil, you would just want to hit a giant reset button?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "Thousands of years ago, God looked at the earth and felt that exact same way."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "scared",
+            "text": "Humanity had become totally consumed by violence.",
+            "image_asset": "gen_04_01"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "But God didn't look down like an angry boss."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "crying",
+            "text": "He was a heartbroken creator."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "So, what did God decide to do about this wave of evil?",
+            "options": [
+                {
+                    "text": "He sent down a strongly worded warning letter"
+                },
+                {
+                    "text": "He decided to wash the earth clean and start over",
+                    "is_correct": true
+                },
+                {
+                    "text": "He just ignored it and focused on creating Jupiter"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Exactly. The evil was so deep, the only way to save the world was to wash it clean.",
+                    "pose": "pointing_up"
+                },
+                "wrong": {
+                    "text": "Not quite! He actually decided to hit the reset button and wash the earth clean.",
+                    "pose": "explaining"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "subtle_smile",
+            "text": "But even in this dark moment, God preserved a remnant of grace: Noah's family."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "explaining",
+            "text": "God told Noah to build a massive ark because a flood was coming.",
+            "image_asset": "gen_04_02"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "laughing",
+            "text": "Fast forward through a lot of extreme animal logistics and heavy lifting..."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "shocked",
+            "text": "...and the sky finally broke open. The waters swallowed everything.",
+            "image_asset": "gen_04_03"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "thinking",
+            "text": "Inside the ark, how do you think Noah and his family felt while the storm raged outside?",
+            "options": [
+                {
+                    "text": "Like they were on a fun, relaxing luxury cruise"
+                },
+                {
+                    "text": "Terrified and claustrophobic in the dark",
+                    "is_correct": true
+                },
+                {
+                    "text": "Chilled like it was just another Tuesday"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Nailed it. It was dark, loud, and incredibly tense.",
+                    "pose": "subtle_smile"
+                },
+                "wrong": {
+                    "text": "Not really! It was loud, dark, and terrifyingly claustrophobic.",
+                    "pose": "scared"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "Imagine being locked inside a floating wooden box for months."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "waiting",
+            "text": "Hearing nothing but the deafening roar of water and holy justice outside.",
+            "image_asset": "gen_04_04"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "Sometimes we go through storms in life where we feel completely boxed in..."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "praying",
+            "text": "...and all we can do is sit in the dark and wait for God to act."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "So, what does the story of the flood ultimately prove about God?",
+            "options": [
+                {
+                    "text": "He hates humanity and wants us to suffer"
+                },
+                {
+                    "text": "He takes evil so seriously that He will intervene to stop it",
+                    "is_correct": true
+                },
+                {
+                    "text": "He just really enjoys dramatic weather"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yes. His judgment is severe, but it comes from a deep desire to protect what is good.",
+                    "pose": "pointing_up"
+                },
+                "wrong": {
+                    "text": "Nah, God ain't like that. It shows He cares so deeply about evil that He absolutely refuses to let it win.",
+                    "pose": "explaining"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "subtle_smile",
+            "text": "Even when things seem incredibly dark, God is always preserving a remnant of hope.",
+            "image_asset": "gen_04_05"
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, when the world feels overwhelmed by evil, help me trust in Your justice and grace. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scratching",
+            "text": "The earth is finally washed clean, and the storm is over. Surely humanity will get it right this time... right?"
+        }
+    ]
+}

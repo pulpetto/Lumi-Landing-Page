@@ -1,0 +1,179 @@
+{
+    "meta": {
+        "id": "gen_21",
+        "title": "The Silver Cup",
+        "bible_ref": "Genesis 42:1 - 44:34"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "thinking",
+            "text": "Have you ever felt that creeping sensation of guilt catching up with you?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "It is a terrifying feeling when your past mistakes finally knock on your front door."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "amazed",
+            "text": "That is exactly what happened to Joseph's brothers when a massive famine forced them to travel to Egypt for food.",
+            "image_asset": "gen_21_01"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "shocked",
+            "text": "They found themselves bowing down before the second most powerful man in the world."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "intrigued",
+            "text": "They had no idea this powerful ruler was actually the brother they sold into slavery decades ago."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "thinking",
+            "text": "How do you think Joseph reacted when he recognized the brothers who betrayed him?",
+            "options": [
+                {
+                    "text": "He immediately ordered their execution"
+                },
+                {
+                    "text": "He hid his identity to test their true character",
+                    "is_correct": true
+                },
+                {
+                    "text": "He threw a surprise welcome party"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Correct! He wanted to see if they had actually changed over the years.",
+                    "pose": "pointing_up"
+                },
+                "wrong": {
+                    "text": "Not quite! He actually hid his identity to test their true character.",
+                    "pose": "explaining"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "thinking",
+            "text": "Joseph set up an intense psychological test to see if they were still the same selfish men.",
+            "image_asset": "gen_21_02"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "Time alone does not heal all wounds or fix toxic family dynamics."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "True reconciliation requires actual proof of real change."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "intrigued",
+            "text": "So Joseph secretly ordered his servants to hide his own silver cup in the grain sack of his youngest brother, Benjamin."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "scared",
+            "text": "When the brothers tried to leave for home, Egyptian guards stopped them and found the stolen cup.",
+            "image_asset": "gen_21_03"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "reading_concerned",
+            "text": "What was the immediate consequence for stealing from the ruler of Egypt?",
+            "options": [
+                {
+                    "text": "Writing a long apology letter"
+                },
+                {
+                    "text": "The thief would become a permanent slave",
+                    "is_correct": true
+                },
+                {
+                    "text": "Paying double the price for the grain"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yes. Benjamin was suddenly sentenced to a life of slavery.",
+                    "pose": "crying"
+                },
+                "wrong": {
+                    "text": "Far worse! The thief was sentenced to become a permanent slave in Egypt.",
+                    "pose": "shocked"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "waiting",
+            "text": "This was the ultimate test."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "Would the brothers abandon their youngest sibling to save themselves, just like they did to Joseph?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "Or had the heavy weight of their past guilt finally changed them?"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "As Benjamin was about to be dragged away in chains, what did the older brother Judah do?",
+            "options": [
+                {
+                    "text": "He quietly packed his bags and left"
+                },
+                {
+                    "text": "He stepped forward and offered his own life instead",
+                    "is_correct": true
+                },
+                {
+                    "text": "He blamed the whole thing on a wild camel"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Exactly! Judah offered to take the punishment so his brother could go free.",
+                    "pose": "muscular"
+                },
+                "wrong": {
+                    "text": "No! Judah bravely stepped forward and offered his own life instead.",
+                    "pose": "amazed"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "amazed",
+            "text": "Judah begged to take Benjamin's place, proving that the toxic cycle of their family had finally been broken.",
+            "image_asset": "gen_21_04"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "True repentance means taking responsibility for your actions, even when it costs you everything."
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, give me the courage to confront my past mistakes and the strength to show genuine change. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "shocked",
+            "text": "Judah has just offered to die for his brother. The test is over. How will Joseph react?"
+        }
+    ]
+}

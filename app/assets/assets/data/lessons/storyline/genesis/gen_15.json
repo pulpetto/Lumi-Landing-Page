@@ -1,0 +1,179 @@
+{
+    "meta": {
+        "id": "gen_15",
+        "title": "The War for Love",
+        "bible_ref": "Genesis 29:31 - 30:24"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "thinking",
+            "text": "Ever feel like you have to constantly prove your worth to be loved?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "Like you have to achieve something huge just to get someone's attention?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "Last time, Jacob was tricked into marrying two sisters: Leah and Rachel."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "And let's just say, the living situation became incredibly toxic."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "crying",
+            "text": "Jacob openly favored Rachel. He completely overlooked Leah.",
+            "image_asset": "gen_15_01"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "How do you think the unloved sister, Leah, tried to win her husband's affection?",
+            "options": [
+                {
+                    "text": "She gave him the silent treatment"
+                },
+                {
+                    "text": "She tried to give him as many sons as possible",
+                    "is_correct": true
+                },
+                {
+                    "text": "She cooked his favorite meals daily"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yep. In that culture, sons were everything, and she thought it would earn his love.",
+                    "pose": "sad"
+                },
+                "wrong": {
+                    "text": "Not quite! She actually thought giving him lots of sons would finally make him love her.",
+                    "pose": "explaining"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "Every time Leah had a baby boy, she named him something heartbreaking."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "waiting",
+            "text": "She literally named her sons things like, \"Now my husband will finally be attached to me.\"",
+            "image_asset": "gen_15_02"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "But it never worked."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading",
+            "text": "Human love can never fix that deep ache of feeling inadequate."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "Meanwhile, Rachel was watching all this and spiraling into a panic... because she couldn't have kids."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "thinking",
+            "text": "What did a desperate Rachel do to compete with her sister?",
+            "options": [
+                {
+                    "text": "She accepted her situation gracefully"
+                },
+                {
+                    "text": "She forced her servant to have kids for her",
+                    "is_correct": true
+                },
+                {
+                    "text": "She adopted a local orphan"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Exactly. She treated her servant like a surrogate just to score points against Leah.",
+                    "pose": "shocked"
+                },
+                "wrong": {
+                    "text": "I wish. She actually used her servant to have kids, just so she could compete with Leah.",
+                    "pose": "dejected"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "angry",
+            "text": "The home turned into an absolute warzone.",
+            "image_asset": "gen_15_03"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scratching",
+            "text": "The sisters literally started trading their servants as surrogates just to keep score."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "It became an exhausting, hollow cycle of trying to produce enough to earn validation."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "Amidst all this toxic competition, who actually cared for Leah when she was overlooked?",
+            "options": [
+                {
+                    "text": "Her dad Laban"
+                },
+                {
+                    "text": "God, who intimately saw her pain",
+                    "is_correct": true
+                },
+                {
+                    "text": "Jacob, who eventually apologized"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yes! When everyone else pushed her aside, God saw her pain and drew near to her.",
+                    "pose": "in_love"
+                },
+                "wrong": {
+                    "text": "No, human love totally failed her. But God saw she was unloved and drew near to her.",
+                    "pose": "explaining"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "in_love",
+            "text": "God intimately saw Leah's pain and poured out His grace on her.",
+            "image_asset": "gen_15_04"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "Human love will always fail to validate our core worth, but God sees and cares for the unloved."
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, when I am exhausted from trying to earn love, help me rest in the fact that You see me and love me exactly as I am. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "shocked",
+            "text": "Twenty years have passed, and Jacob is finally heading home. But the brother who swore to kill him is marching toward him with 400 men..."
+        }
+    ]
+}

@@ -1,0 +1,174 @@
+{
+    "meta": {
+        "id": "gen_19",
+        "title": "The Empty Room",
+        "bible_ref": "Genesis 39:1-23"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "thinking",
+            "text": "Have you ever done the absolute right thing, but still got punished for it?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "It is a uniquely frustrating and painful feeling."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "After being sold by his own brothers, Joseph actually started bouncing back."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "amazed",
+            "text": "He worked incredibly hard as a slave in Egypt and was eventually put in charge of his master's entire estate.",
+            "image_asset": "gen_19_01"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "But then, his master's wife started taking a strong interest in him. What did she do?",
+            "options": [
+                {
+                    "text": "She asked him to teach her his language"
+                },
+                {
+                    "text": "She tried to pressure him into sleeping with her",
+                    "is_correct": true
+                },
+                {
+                    "text": "She invited him to a fancy Egyptian tea party"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yep. Day after day, she cornered him and demanded he sleep with her.",
+                    "pose": "shocked"
+                },
+                "wrong": {
+                    "text": "Not exactly! She actually relentlessly pressured him into sleeping with her.",
+                    "pose": "scared"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "muscular",
+            "text": "Joseph refused her advances every single time."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "He chose integrity over a risky shortcut to power."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "But one day, they were completely alone in the house."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "reading_concerned",
+            "text": "When she suddenly grabbed his clothes to force him, how did Joseph react?",
+            "options": [
+                {
+                    "text": "He tried to politely change the subject"
+                },
+                {
+                    "text": "He ran out of the house, leaving his cloak behind",
+                    "is_correct": true
+                },
+                {
+                    "text": "He challenged her to an arm wrestling match"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Right! He sprinted out of there so fast he left his clothing right in her hands.",
+                    "pose": "extatic_jump"
+                },
+                "wrong": {
+                    "text": "I wish! He actually sprinted out of there so fast he left his clothing in her hands.",
+                    "pose": "shocked"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "angry",
+            "text": "Getting rejected did not sit well with her ego.",
+            "image_asset": "gen_19_02"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "She completely flipped the story and used his abandoned clothes to frame him."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "crying",
+            "text": "She lied to her husband, claiming Joseph was the one who tried to attack her.",
+            "image_asset": "gen_19_03"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "thinking",
+            "text": "So after Joseph showed perfect integrity, what was his reward?",
+            "options": [
+                {
+                    "text": "A quick promotion to head butler"
+                },
+                {
+                    "text": "He was thrown into a dark, hopeless dungeon",
+                    "is_correct": true
+                },
+                {
+                    "text": "A polite apology from his master"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Tragically, yes. He did the right thing and lost everything all over again.",
+                    "pose": "crying"
+                },
+                "wrong": {
+                    "text": "Unfortunately, no. He did the right thing and was thrown straight into a dungeon.",
+                    "pose": "dejected"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "Doing the right thing rarely results in an immediate reward."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "Sometimes, doing the right thing costs you absolutely everything."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "waiting",
+            "text": "But even in that cold, unfair prison cell, the story tells us that God was right there with him.",
+            "image_asset": "gen_19_04"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "God's presence doesn't guarantee you won't end up in the pit or the prison, but His presence is what sustains you in the dark."
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, when doing the right thing feels deeply unfair, help me trust that You are with me even in the darkest places. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "intrigued",
+            "text": "Joseph did everything right and still ended up rotting in a foreign prison. With no connections and no hope, is this where the dream dies?"
+        }
+    ]
+}

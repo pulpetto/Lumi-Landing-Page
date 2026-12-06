@@ -1,0 +1,180 @@
+{
+    "meta": {
+        "id": "gen_05",
+        "title": "Bricks and Babble",
+        "bible_ref": "Genesis 9:1-17, 11:1-9"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "thinking",
+            "text": "Have you ever been obsessed with \"making a name for yourself\"?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "subtle_smile",
+            "text": "Like chasing followers, building a brand, or leaving a massive legacy?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "Humanity felt that exact same urge right after God hit the reset button."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "amazed",
+            "text": "God had just sealed a promise with a rainbow, telling humans to spread out and fill the earth.",
+            "image_asset": "gen_05_01"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "Do you think humanity listened to this straightforward command?",
+            "options": [
+                {
+                    "text": "Yes, they eagerly explored the globe"
+                },
+                {
+                    "text": "No, they clumped together to build a giant city",
+                    "is_correct": true
+                },
+                {
+                    "text": "They just stayed on the boat and refused to leave"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Correct! They completely ignored God and decided to stick together.",
+                    "pose": "extatic_jump"
+                },
+                "wrong": {
+                    "text": "Not quite! They completely ignored God and decided to build a giant city instead.",
+                    "pose": "explaining"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "muscular",
+            "text": "They gathered in a place called Babel and started laying bricks.",
+            "image_asset": "gen_05_02"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "But, their goal wasn't just to make a cool building. Far from it."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "angry",
+            "text": "They explicitly wanted to reach the heavens and make a name for themselves.",
+            "image_asset": "gen_05_03"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "This is that same seductive illusion of self-sufficiency we face today."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "muscular",
+            "text": "The belief that we don't need God if we can just build our own kingdom high enough."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "scratching",
+            "text": "So what did God do when He saw this giant monument of human pride?",
+            "options": [
+                {
+                    "text": "He sent a lightning bolt to blow it up"
+                },
+                {
+                    "text": "He scrambled their languages",
+                    "is_correct": true
+                },
+                {
+                    "text": "He sent another flood, forgetting the rainbow"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Exactly! He confused their language, instantly stopping the project.",
+                    "pose": "pointing_up"
+                },
+                "wrong": {
+                    "text": "Haha nah, fortunately He didn't! He actually just scrambled their languages so they couldn't communicate.",
+                    "pose": "laughing"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "shocked",
+            "text": "Suddenly, the builders couldn't understand a single word anyone was saying!",
+            "image_asset": "gen_05_04"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "God didn't do this just to be mean or ruin their fun."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "praying",
+            "text": "He disrupted their plans to save them from themselves."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "pointing_up",
+            "text": "The massive tower of Babel was left unfinished.",
+            "image_asset": "gen_05_05"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "waiting",
+            "text": "And humanity finally scattered across the globe, just like God originally asked."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "thinking",
+            "text": "Why would God need to save us from our own successful plans?",
+            "options": [
+                {
+                    "text": "Because arrogance always leads to disaster",
+                    "is_correct": true
+                },
+                {
+                    "text": "Because He would get jealous of our success"
+                },
+                {
+                    "text": "Because we might become too competetive for Him"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Right. When our pride takes over, God's disruption is actually an act of mercy.",
+                    "pose": "praying"
+                },
+                "wrong": {
+                    "text": "Haha, no! The truth is, human unity built on arrogance always leads to division and disaster.",
+                    "pose": "explaining"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading",
+            "text": "The modern obsession with clout chasing is the exact same spirit that built Babel."
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, when I am tempted to replace you with my kingdom, humble my heart and align my plans with Yours. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "intrigued",
+            "text": "Humanity is scattered, confused, and completely lost across the globe. How will God ever fix a whole world of rebels?"
+        }
+    ]
+}

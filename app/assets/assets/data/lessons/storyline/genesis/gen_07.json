@@ -1,0 +1,185 @@
+{
+    "meta": {
+        "id": "gen_07",
+        "title": "The Smoking Firepot",
+        "bible_ref": "Genesis 15:1-21"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "thinking",
+            "text": "Ever felt like God gave you a promise, but He is taking absolutely forever to deliver?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "You start wondering if He forgot, or if you just imagined the whole thing."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "That is exactly where Abram found himself."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "waiting",
+            "text": "Years had passed since God promised him a massive family, but he was getting older...",
+            "image_asset": "gen_07_01"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scratching",
+            "text": "...and he and his wife Sarai still didn't have a single child."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "How did Abram bring this up to God?",
+            "options": [
+                {
+                    "text": "He angrily cancelled his prayer subscription"
+                },
+                {
+                    "text": "He honestly confessed his doubts and fears",
+                    "is_correct": true
+                },
+                {
+                    "text": "He politely pretended everything was fine"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Exactly! He brought his raw, unfiltered doubt straight to God.",
+                    "pose": "extatic_jump"
+                },
+                "wrong": {
+                    "text": "Not quite! He actually laid out his raw, unfiltered doubts to God.",
+                    "pose": "subtle_smile"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "pointing_up",
+            "text": "God didn't get mad. Instead, He told Abram to look up at the night sky and count the stars.",
+            "image_asset": "gen_07_02"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "amazed",
+            "text": "He promised Abram's family would be just as countless."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "But Abram still craved a tangible guarantee. So, God did something intense."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "scared",
+            "text": "He told Abram to bring animals, cut them in half, and lay the pieces across from each other.",
+            "image_asset": "gen_07_03"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "thinking",
+            "text": "What was the point of this gruesome ancient setup?",
+            "options": [
+                {
+                    "text": "It was an ancient way of signing a legally binding contract",
+                    "is_correct": true
+                },
+                {
+                    "text": "God wanted to teach Abram how to butcher a cow"
+                },
+                {
+                    "text": "It was just a very weird barbecue setup"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Spot on! In ancient times, walking between cut animals meant 'May this happen to me if I break my promise.'",
+                    "pose": "explaining"
+                },
+                "wrong": {
+                    "text": "Haha no! It was actually an ancient way of signing a legally binding contract.",
+                    "pose": "laughing"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "shocked",
+            "text": "Usually, both people would walk through the blood to seal the 50/50 deal."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "waiting",
+            "text": "But as the sun went down, a terrifying darkness fell, and Abram fell into a deep sleep."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "amazed",
+            "text": "Then, a smoking firepot and a blazing torch appeared in the darkness.",
+            "image_asset": "gen_07_04"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "Who walked between the animal pieces?",
+            "options": [
+                {
+                    "text": "Just Abram, taking all the risk"
+                },
+                {
+                    "text": "God alone, representing Himself as the fire and smoke",
+                    "is_correct": true
+                },
+                {
+                    "text": "Both of them walked through together"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yes! God took the entire burden of the promise upon Himself.",
+                    "pose": "extatic_jump"
+                },
+                "wrong": {
+                    "text": "Actually, God walked through completely alone!",
+                    "pose": "explaining"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "shocked",
+            "text": "By walking through alone, God was saying, 'I will pay the price if this promise fails.'",
+            "image_asset": "gen_07_05"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "subtle_smile",
+            "text": "True covenant isn't a 50/50 contract where God meets you halfway."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "It’s God stepping into our darkness and taking the burden completely on Himself."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "When life gets dark and we feel forgotten, we can trust that God has guaranteed our future at His own expense."
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, when I am crippled by doubt, help me to rest in the fact that You have secured my future. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "God just signed a literal blood pact. But as the clock keeps ticking, Abram and Sarai are about to take matters into their own hands..."
+        }
+    ]
+}

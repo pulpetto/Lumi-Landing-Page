@@ -1,0 +1,189 @@
+{
+    "meta": {
+        "id": "gen_12",
+        "title": "The Stolen Blessing",
+        "bible_ref": "Genesis 27:1-41"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "thinking",
+            "text": "Have you ever felt so desperate to succeed that you considered bending the rules?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "Maybe telling a tiny white lie, or stepping on someone else to get what you deserve?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "That exact temptation to hustle for control tore an entire family apart in Genesis."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "waiting",
+            "text": "Isaac was old, blind, and ready to pass down the ultimate family blessing to his oldest son, Esau.",
+            "image_asset": "gen_12_01"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "But Jacob, the younger brother, was insanely ambitious and wanted that blessing for himself."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "And with his mother's help, he hatched a deeply messed up plan to steal it."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "How did Jacob manage to trick his blind father?",
+            "options": [
+                {
+                    "text": "He wore goat skins on his arms to feel hairy like Esau",
+                    "is_correct": true
+                },
+                {
+                    "text": "He used a primitive voice-changer"
+                },
+                {
+                    "text": "He just politely asked and Isaac got confused"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yep! Esau was a hairy guy, so Jacob literally wore dead animal skins to fake it.",
+                    "pose": "shocked"
+                },
+                "wrong": {
+                    "text": "Haha, no! He actually tied fuzzy goat skins to his arms because his brother was super hairy.",
+                    "pose": "laughing"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "shocked",
+            "text": "Jacob wore his brother's clothes and covered his skin in animal fur.",
+            "image_asset": "gen_12_02"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "He stood right in front of his vulnerable, blind dad..."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "angry",
+            "text": "...and flat-out lied to his face."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "Isaac fell for the disguise and gave Jacob the irreplaceable family blessing."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "thinking",
+            "text": "What happened when Esau came home and realized he was robbed?",
+            "options": [
+                {
+                    "text": "He calmly accepted his new reality"
+                },
+                {
+                    "text": "He burst into tears and plotted to kill Jacob",
+                    "is_correct": true
+                },
+                {
+                    "text": "He demanded a recount of the blessing"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Exactly. The betrayal was so deep it sparked an immediate murderous rage.",
+                    "pose": "crying"
+                },
+                "wrong": {
+                    "text": "I wish! He actually burst into bitter tears and vowed to murder Jacob.",
+                    "pose": "scared"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "crying",
+            "text": "Esau was completely devastated.",
+            "image_asset": "gen_12_03"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "And his heartbreak immediately turned into a violent, murderous rage."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "Jacob thought he was securing his future by taking control into his own hands."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "But stepping out of God's timing to force a blessing..."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "...only created a heavy curse of broken relationships."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "What does Jacob's desperate hustle teach us about our own ambitions?",
+            "options": [
+                {
+                    "text": "If you want something bad enough, you should just take it"
+                },
+                {
+                    "text": "You cannot build a secure life on a foundation of deceit",
+                    "is_correct": true
+                },
+                {
+                    "text": "God rewards those who are highly manipulative"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Right. The exhausting burden of trying to control our own destiny always backfires.",
+                    "pose": "pointing_up"
+                },
+                "wrong": {
+                    "text": "Not quite! The truth is that you can never build a secure life on deceit.",
+                    "pose": "explaining"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "subtle_smile",
+            "text": "True freedom comes from surrendering to grace, rather than hustling to fake our own success.",
+            "image_asset": "gen_12_04"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "You cannot build a secure life on a foundation of deceit."
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, when I am tempted to manipulate my way forward, help me to surrender to Your grace and trust Your timing. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "shocked",
+            "text": "Jacob got exactly what he wanted, but now his brother is plotting to murder him. With a target on his back, where can he even go?"
+        }
+    ]
+}

@@ -1,0 +1,180 @@
+{
+    "meta": {
+        "id": "gen_10",
+        "title": "The God Who Sees the Outcast",
+        "bible_ref": "Genesis 21:1-21"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "thinking",
+            "text": "Have you ever finally achieved a massive, life-changing goal..."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "subtle_smile",
+            "text": "...only to realize the rest of your life is still full of messy drama?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "Abraham and Sarah just experienced that exact emotional whiplash."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "extatic_jump",
+            "text": "After 25 years of waiting, Sarah miraculously gave birth to their promised son, Isaac!",
+            "image_asset": "gen_10_01"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "amazed",
+            "text": "It was the ultimate joyful triumph for their family."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scratching",
+            "text": "But remember Hagar and Ishmael? The \"backup plan\" family from a few chapters ago?"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "How do you think Sarah reacted to seeing teenage Ishmael playing near her new miracle baby?",
+            "options": [
+                {
+                    "text": "She excitedly asked him to be the babysitter"
+                },
+                {
+                    "text": "She demanded Abraham kick them out forever",
+                    "is_correct": true
+                },
+                {
+                    "text": "She politely ignored it and minded her own business"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Right. Her jealousy was instantly toxic, and she wanted them completely gone.",
+                    "pose": "pointing_up"
+                },
+                "wrong": {
+                    "text": "Not even close! Her jealousy exploded, and she wanted them gone forever.",
+                    "pose": "shocked"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "dejected",
+            "text": "Heartbroken, Abraham packed some bread and water, and sent them out into the harsh desert.",
+            "image_asset": "gen_10_02"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "It's wild how quickly our greatest triumphs can cause profound pain for someone else."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "subtle_smile",
+            "text": "Life is rarely perfectly clean."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "Hagar wandered the scorching desert until their water ran completely dry."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "crying",
+            "text": "Unable to watch her son die, she placed him under a bush, walked away, and wept.",
+            "image_asset": "gen_10_03"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "thinking",
+            "text": "How did God respond to the cries of this exiled, broken family?",
+            "options": [
+                {
+                    "text": "He sent an angel to rescue and comfort them",
+                    "is_correct": true
+                },
+                {
+                    "text": "He told them to pull themselves up by their bootstraps"
+                },
+                {
+                    "text": "He scolded Abraham from heaven for making a mess"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yes! He heard the boy crying and stepped right into their despair.",
+                    "pose": "praying"
+                },
+                "wrong": {
+                    "text": "No way! He heard the boy crying and actively stepped into their despair to save them.",
+                    "pose": "explaining"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "amazed",
+            "text": "God opened Hagar's eyes to see a well of water, saving their lives.",
+            "image_asset": "gen_10_04"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "He also promised that Ishmael would grow into a great nation of his own."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "What does this incredibly messy family drama show us about God?",
+            "options": [
+                {
+                    "text": "He only blesses people who never make mistakes"
+                },
+                {
+                    "text": "His compassion isn't exclusive; He deeply loves the outcast",
+                    "is_correct": true
+                },
+                {
+                    "text": "He exclusively cares about the \"main characters\""
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Exactly. He is faithful to His promises, but His love extends to the abandoned, too.",
+                    "pose": "in_love"
+                },
+                "wrong": {
+                    "text": "Not quite! The beauty here is that His compassion extends to the abandoned, too.",
+                    "pose": "subtle_smile"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "subtle_smile",
+            "text": "Even if you feel like the backup plan, the God of the universe sees you and hears your cries.",
+            "image_asset": "gen_10_05"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading",
+            "text": "Life is rarely clean, but God fulfills His promises while still meeting us in our deepest deserts."
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, when I feel cast aside or forgotten, remind me that You are the God who sees me and hears my cries. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "shocked",
+            "text": "After decades of waiting, Abraham finally has his miracle son. The promise is secure. But God is about to ask for the one thing Abraham cannot bear to lose."
+        }
+    ]
+}

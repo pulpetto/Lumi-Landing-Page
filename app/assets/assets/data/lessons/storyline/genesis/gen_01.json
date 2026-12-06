@@ -1,0 +1,165 @@
+{
+    "meta": {
+        "id": "gen_01",
+        "title": "Out of Nothing",
+        "bible_ref": "Genesis 1:1 - 2:3"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "thinking",
+            "text": "Ever looked at your life and thought, 'Wow, what a mess'?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "subtle_smile",
+            "text": "Well, you are not alone."
+        },
+        {
+            "type": "info_img",
+            "pose": "explaining",
+            "text": "The entire universe actually started out in the exact same chaotic state.",
+            "image_asset": "gen_01_01"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "But how did God respond to this?",
+            "options": [
+                {
+                    "text": "He pretended that it was ok"
+                },
+                {
+                    "text": "He spoke order and beauty right into it",
+                    "is_correct": true
+                },
+                {
+                    "text": "He had no clue what to do"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yes, he simply spoke it! Truly incredible.",
+                    "pose": "extatic_jump"
+                },
+                "wrong": {
+                    "text": "Actually, no! He brought perfect order into the void just by speaking.",
+                    "pose": "subtle_smile"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "amazed",
+            "text": "Out of wild, empty chaos, God brought order and beauty."
+        },
+        {
+            "type": "info_img",
+            "pose": "explaining",
+            "text": "He separated light from dark, gathered the oceans, and grew vibrant plants.",
+            "image_asset": "gen_01_02"
+        },
+        {
+            "type": "info_text",
+            "pose": "scratching",
+            "text": "But He wasn't just throwing things at the wall to see what stuck."
+        },
+        {
+            "type": "info_img",
+            "pose": "pointing_up",
+            "text": "He was building the stage for His absolute masterpiece.",
+            "image_asset": "gen_01_03"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "When God finally created humans, how did He view them?",
+            "options": [
+                {
+                    "text": "As unpaid interns to run the earth"
+                },
+                {
+                    "text": "As His ultimate masterpiece, made in His image",
+                    "is_correct": true
+                },
+                {
+                    "text": "As a mild disappointment compared to the platypus"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Spot on! You aren't an afterthought. You're the crown jewel.",
+                    "pose": "extatic_jump"
+                },
+                "wrong": {
+                    "text": "Haha, not really! He viewed humans as his absolute masterpiece.",
+                    "pose": "subtle_smile"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "happy_eyes_closed",
+            "text": "You were intentionally crafted to reflect the Creator's image.",
+            "image_asset": "gen_01_04"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "extatic_jump",
+            "text": "Fabulous, isn't it?"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "scratching",
+            "text": "So, after six days of crafting the universe, how did God wrap up the week?",
+            "options": [
+                {
+                    "text": "Started working on another galaxy"
+                },
+                {
+                    "text": "Took a step back to rest and enjoy it all",
+                    "is_correct": true
+                },
+                {
+                    "text": "Kept working to make the earth 110% perfect"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Right, he created a beautiful rhythm of rest called the Sabbath.",
+                    "pose": "pointing_up"
+                },
+                "wrong": {
+                    "text": "Not quite! He actually stopped working entirely to enjoy creation.",
+                    "pose": "explaining"
+                }
+            }
+        },
+        {
+            "type": "info_txt",
+            "character_pose": "pointing_side",
+            "text": "God didn't rest on the seventh day because He was physically exhausted."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "amazed",
+            "text": "He rested to show us that stillness is built right into the universe's design."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "subtle_smile",
+            "text": "In a world of endless anxiety, you belong to a God of deep intention and peace.",
+            "image_asset": "gen_01_05"
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, when I feel anxious or without purpose, help me trust that I am Your intentional masterpiece. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "shocked",
+            "text": "With creation perfectly ordered and peaceful, what could possibly ruin it?"
+        }
+    ]
+}

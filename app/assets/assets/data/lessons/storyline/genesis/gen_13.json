@@ -1,0 +1,168 @@
+{
+    "meta": {
+        "id": "gen_13",
+        "title": "The Stairway in the Desert",
+        "bible_ref": "Genesis 28:10-22"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "thinking",
+            "text": "Have you ever messed up so badly that you just wanted to disappear?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "Maybe you felt like your mistakes completely disqualified you from being loved or having a purpose."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "That’s exactly where we find Jacob."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "scared",
+            "text": "He’s a guilty fugitive on the run, completely alone in the freezing desert.",
+            "image_asset": "gen_13_01"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "Exhausted and paranoid, he uses a literal rock for a pillow and falls asleep."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "What do you think happened to Jacob while he was sleeping in the dirt?",
+            "options": [
+                {
+                    "text": "He was chased by a pack of wild wolves"
+                },
+                {
+                    "text": "He had a mind-blowing vision of heaven",
+                    "is_correct": true
+                },
+                {
+                    "text": "He woke up to find his sandals stolen"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yep! Right there in the dirt, the heavens ripped open in a massive vision.",
+                    "pose": "shocked"
+                },
+                "wrong": {
+                    "text": "Haha, nope! He actually had a completely mind-blowing, supernatural dream.",
+                    "pose": "laughing"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "amazed",
+            "text": "Jacob dreamt of a massive stairway connecting earth to heaven, with angels going up and down.",
+            "image_asset": "gen_13_02"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "And standing right at the top of the stairway was God Himself."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scratching",
+            "text": "Now, remember... Jacob is a liar who just destroyed his family."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "thinking",
+            "text": "So, what did God say to this guilty, scheming fugitive?",
+            "options": [
+                {
+                    "text": "I am going to strike you down for your lies!"
+                },
+                {
+                    "text": "I will give you this land, protect you, and never leave you.",
+                    "is_correct": true
+                },
+                {
+                    "text": "You are officially on heavenly probation."
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Crazy, right? God gave him an absolute, unconditional promise of blessing.",
+                    "pose": "extatic_jump"
+                },
+                "wrong": {
+                    "text": "Actually, no! God did the exact opposite of what Jacob deserved.",
+                    "pose": "subtle_smile"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "God didn't show up to lecture Jacob or demand a formal apology."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "in_love",
+            "text": "Instead, He showed up to fiercely pursue him with unearned grace."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "How did Jacob react when he woke up from this intense dream?",
+            "options": [
+                {
+                    "text": "He was terrified and awestruck that God was there",
+                    "is_correct": true
+                },
+                {
+                    "text": "He hit the snooze button to finish the dream"
+                },
+                {
+                    "text": "He started charging admission to see the magic rock"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Exactly. He realized that God's presence had been right there in the dirt with him.",
+                    "pose": "praying"
+                },
+                "wrong": {
+                    "text": "Not quite! He woke up terrified and completely awestruck by God's presence.",
+                    "pose": "shocked"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "shocked",
+            "text": "Jacob woke up trembling, realizing that the Creator of the universe had met him in the wasteland.",
+            "image_asset": "gen_13_03"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "God’s presence isn't a VIP reward for good behavior."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "subtle_smile",
+            "text": "It’s a gift that meets us at our absolute lowest, most broken moments."
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, when I feel disqualified by my mistakes, help me to see that Your grace reaches all the way down into the dirt. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "intrigued",
+            "text": "God promised to be with him, but Jacob is about to walk right into a trap. What happens when the ultimate con-man meets someone even more deceptive?"
+        }
+    ]
+}

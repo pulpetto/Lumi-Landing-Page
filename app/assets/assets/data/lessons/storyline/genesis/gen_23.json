@@ -1,0 +1,174 @@
+{
+    "meta": {
+        "id": "gen_23",
+        "title": "What You Meant for Evil",
+        "bible_ref": "Genesis 50:15-26"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "thinking",
+            "text": "Have you ever felt like someone's forgiveness had an expiration date?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "Like they were just waiting for the right moment to finally get even with you?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "Joseph's brothers felt that exact same paranoia."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "Their father Jacob had just passed away."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "scared",
+            "text": "The brothers were suddenly convinced that Joseph's mercy was just a polite act for their dad.",
+            "image_asset": "gen_23_01"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "What did the panicked brothers do to protect themselves from Joseph's potential revenge?",
+            "options": [
+                {
+                    "text": "They packed their bags and fled"
+                },
+                {
+                    "text": "They faked a message from their dead father",
+                    "is_correct": true
+                },
+                {
+                    "text": "They challenged him to a duel"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Spot on! They actually sent a message claiming Jacob's dying wish was for Joseph to forgive them.",
+                    "pose": "amazed"
+                },
+                "wrong": {
+                    "text": "Not quite! They actually sent a fake message claiming it was their father's dying wish for Joseph to forgive them.",
+                    "pose": "explaining"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "crying",
+            "text": "When Joseph received this desperate message, he actually broke down and cried.",
+            "image_asset": "gen_23_02"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "He was heartbroken that they still could not accept his genuine forgiveness."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "thinking",
+            "text": "It is so hard for us to believe that grace is real and permanent."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "waiting",
+            "text": "The brothers finally threw themselves at his feet, offering to be his slaves."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "scratching",
+            "text": "How did Joseph respond to them begging on the floor?",
+            "options": [
+                {
+                    "text": "He reminded them that he was not God",
+                    "is_correct": true
+                },
+                {
+                    "text": "He gave them a long lecture about trust"
+                },
+                {
+                    "text": "He agreed to make them part-time slaves"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Exactly. He told them not to be afraid, reminding them that he was not in the place of God to judge them.",
+                    "pose": "pointing_up"
+                },
+                "wrong": {
+                    "text": "No! He actually comforted them and reminded them that he wasn't God to judge them.",
+                    "pose": "dejected"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "pointing_up",
+            "text": "Then Joseph delivered the most powerful realization of his entire life.",
+            "image_asset": "gen_23_03"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "amazed",
+            "text": "\"You intended to harm me, but God intended it for good to accomplish what is now being done.\""
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "We all have moments where we fear our worst mistakes have permanently ruined the future."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "What does this story reveal about how God handles human evil?",
+            "options": [
+                {
+                    "text": "He ignores it and hopes for the best"
+                },
+                {
+                    "text": "He weaves our darkest tragedies into redemption",
+                    "is_correct": true
+                },
+                {
+                    "text": "He creates the evil to teach us a lesson"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yes! God does not cause evil, but He is sovereign enough to build our redemption out of it.",
+                    "pose": "extatic_jump"
+                },
+                "wrong": {
+                    "text": "Not really! God does not cause evil, but He can weave our darkest tragedies into ultimate redemption.",
+                    "pose": "explaining"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "in_love",
+            "text": "Even the things meant to destroy you can be used by God to build a masterpiece.",
+            "image_asset": "gen_23_04"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "God does not cause evil, but He is powerful enough to redeem it completely."
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, when I fear my mistakes have ruined my future, help me trust that You can weave even the darkest threads into a masterpiece. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "shocked",
+            "text": "Genesis ends with the family safe, but soon a new Pharaoh will rise who doesn't remember Joseph at all."
+        }
+    ]
+}

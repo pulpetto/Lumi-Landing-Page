@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Replaced by `flutter build web --base-href`. The web app is served from /app/ on thelumi.app. -->
+  <base href="/app/">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lumi – Bible stories, a few minutes a day</title>
+  <meta name="description" content="Play Lumi in your browser: short, playful Bible lessons you'll actually finish.">
+  <meta name="theme-color" content="#182130">
+  <meta property="og:title" content="Lumi – Bible stories, a few minutes a day">
+  <meta property="og:description" content="Short, playful Bible lessons you'll actually finish. Play in your browser.">
+  <meta property="og:image" content="icons/Icon-512.png">
+
+  <!-- Installable as an app from the browser (Add to Home Screen) -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Lumi">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+
+  <link rel="preload" href="splash.png" as="image">
+
+  <style>
+    :root {
+      --page-bg: #182130;
+      --app-bg: #021f2c;
+      --splash: #22d3ee;
+      --brand: #00d9ff;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      height: 100%;
+      background: var(--page-bg);
+      overscroll-behavior: none;
+      -webkit-tap-highlight-color: transparent;
+      font-family: 'Nunito', ui-rounded, system-ui, -apple-system, 'Segoe UI', sans-serif;
+      color: #fff;
+    }
+
+    /* ---------- Phone / small tablet: the app fills the screen ---------- */
+    #device {
+      position: fixed;
+      inset: 0;
+      background: var(--app-bg);
+      overflow: hidden;
+    }
+
+    #app { position: absolute; inset: 0; }
+
+    .chrome { display: none; }
+
+    /* ---------- Desktop / large screens: the app sits in a phone frame ---------- */
+    @media (min-width: 700px) and (min-height: 560px) {
+      body {
+        background-color: var(--page-bg);
+        background-image:
+          radial-gradient(60% 50% at 50% 45%, rgba(0, 217, 255, .14), transparent 70%),
+          radial-gradient(1.5px 1.5px at 12% 18%, rgba(255,255,255,.55), transparent 60%),
+          radial-gradient(1px 1px at 28% 72%, rgba(255,255,255,.35), transparent 60%),
+          radial-gradient(1.5px 1.5px at 46% 14%, rgba(255,255,255,.4), transparent 60%),
+          radial-gradient(1px 1px at 63% 88%, rgba(255,255,255,.5), transparent 60%),
+          radial-gradient(1.5px 1.5px at 78% 58%, rgba(255,255,255,.35), transparent 60%),
+          radial-gradient(1px 1px at 89% 26%, rgba(255,255,255,.45), transparent 60%),
+          radial-gradient(1px 1px at 6% 52%, rgba(255,255,255,.3), transparent 60%),
+          radial-gradient(1.5px 1.5px at 94% 84%, rgba(255,255,255,.3), transparent 60%);
+      }
+
+      #device {
+        inset: auto;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        /* iPhone-ish proportions, shrinking to fit shorter windows */
+        height: min(860px, calc(100dvh - 48px));
+        width: calc(min(860px, calc(100dvh - 48px)) * 0.4615);
+        border-radius: 48px;
+        border: 10px solid #0b1220;
+        box-shadow:
+          0 0 0 1px rgba(255, 255, 255, .08),
+          0 0 0 11px rgba(0, 217, 255, .12),
+          0 40px 120px -20px rgba(0, 0, 0, .7),
+          0 0 80px -10px rgba(0, 217, 255, .35);
+      }
+
+      #app { border-radius: 38px; overflow: hidden; }
+
+      .chrome { display: flex; }
+
+      .topbar {
+        position: fixed;
+        top: 20px;
+        left: 24px;
+        right: 24px;
+        align-items: center;
+        justify-content: space-between;
+        pointer-events: none;
+      }
+      .topbar a { pointer-events: auto; }
+
+      .home {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        color: #fff;
+        text-decoration: none;
+        font-weight: 800;
+        font-size: 20px;
+        opacity: .9;
+        transition: opacity .2s;
+      }
+      .home:hover { opacity: 1; }
+      .home img { width: 36px; height: 36px; border-radius: 10px; }
+
+      .get-app {
+        color: #cbd5e1;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 14px;
+        padding: 10px 16px;
+        border-radius: 999px;
+        border: 1px solid #2b3a52;
+        background: rgba(30, 41, 59, .6);
+        transition: border-color .2s, color .2s;
+      }
+      .get-app:hover { color: #fff; border-color: rgba(0, 217, 255, .6); }
+    }
+
+    /* ---------- Loading splash (matches the native splash screen) ---------- */
+    #splash {
+      position: absolute;
+      inset: 0;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      background: var(--splash);
+      transition: opacity .35s ease;
+    }
+    @media (min-width: 700px) and (min-height: 560px) {
+      #splash { border-radius: 38px; }
+    }
+    #splash img {
+      width: 46%;
+      max-width: 180px;
+      animation: bob 2.4s ease-in-out infinite;
+    }
+    #splash.hidden { opacity: 0; pointer-events: none; }
+
+    .dots { display: flex; gap: 8px; }
+    .dots span {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: rgba(2, 31, 44, .55);
+      animation: pulse 1.2s ease-in-out infinite;
+    }
+    .dots span:nth-child(2) { animation-delay: .15s; }
+    .dots span:nth-child(3) { animation-delay: .3s; }
+
+    #splash-error {
+      display: none;
+      max-width: 80%;
+      text-align: center;
+      color: #021f2c;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+    #splash-error button {
+      margin-top: 14px;
+      border: 0;
+      border-radius: 14px;
+      padding: 12px 22px;
+      background: #021f2c;
+      color: #fff;
+      font: inherit;
+      cursor: pointer;
+    }
+    #splash.error .dots { display: none; }
+    #splash.error #splash-error { display: block; }
+
+    @keyframes bob { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
+    @keyframes pulse { 0%, 100% { opacity: .35; transform: scale(.8) } 50% { opacity: 1; transform: scale(1) } }
+
+    @media (prefers-reduced-motion: reduce) {
+      #splash img, .dots span { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="chrome topbar">
+    <a class="home" href="/" aria-label="Back to thelumi.app">
+      <img src="icons/Icon-192.png" alt="">
+      Lumi
+    </a>
+    <a class="get-app" href="/#download">Get the mobile app</a>
+  </div>
+
+  <main id="device">
+    <div id="app"></div>
+    <div id="splash" role="status" aria-label="Loading Lumi">
+      <img src="splash.png" alt="">
+      <div class="dots" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div id="splash-error">
+        Lumi couldn't load. Check your connection and try again.
+        <br>
+        <button type="button" onclick="location.reload()">Try again</button>
+      </div>
+    </div>
+  </main>
+
+  <noscript>
+    <p style="position:fixed;inset:auto 0 24px;text-align:center;z-index:20">Lumi needs JavaScript to run in your browser.</p>
+  </noscript>
+
+  <script>
+    // The Rive web runtime bundled with rive 0.14.0 calls
+    // framebufferTexturePixelLocalStorageWEBGL with an outdated signature,
+    // which current Chrome rejects, so animations render as grey boxes.
+    // Hiding the pixel-local-storage extension makes Rive use its standard
+    // WebGL path (the same one Safari and Firefox use).
+    (function () {
+      var PLS = 'WEBGL_shader_pixel_local_storage';
+      [window.WebGL2RenderingContext, window.WebGLRenderingContext].forEach(function (Ctx) {
+        if (!Ctx) return;
+        var getExtension = Ctx.prototype.getExtension;
+        Ctx.prototype.getExtension = function (name) {
+          return name === PLS ? null : getExtension.call(this, name);
+        };
+        var getSupported = Ctx.prototype.getSupportedExtensions;
+        Ctx.prototype.getSupportedExtensions = function () {
+          var list = getSupported.call(this);
+          return list && list.filter(function (n) { return n !== PLS; });
+        };
+      });
+    })();
+
+    (function () {
+      var splash = document.getElementById('splash');
+      window.addEventListener('flutter-first-frame', function () {
+        splash.classList.add('hidden');
+        setTimeout(function () { splash.remove(); }, 400);
+      });
+      window.__lumiLoadFailed = function () { splash.classList.add('error'); };
+    })();
+  </script>
+  <script src="flutter_bootstrap.js?v=20261206212534" async></script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+{
+    "meta": {
+        "id": "gen_22",
+        "title": "The Unmasking",
+        "bible_ref": "Genesis 45:1-28"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "thinking",
+            "text": "Imagine holding the power to ruin the life of someone who ruined yours."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "intrigued",
+            "text": "Do you take revenge, or do you let it go?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading",
+            "text": "Judah had just offered his own life to save his younger brother."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "crying",
+            "text": "Seeing this ultimate proof of change, Joseph could not hold his emotions in anymore."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "explaining",
+            "text": "He immediately ordered all of his Egyptian servants and guards out of the room.",
+            "image_asset": "gen_22_01"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "Once they were completely alone, Joseph started weeping so loudly that the people outside could hear him."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "shocked",
+            "text": "What did Joseph finally say to his terrified brothers?",
+            "options": [
+                {
+                    "text": "Welcome to pranked, Egyptian edition!"
+                },
+                {
+                    "text": "I am Joseph! Is my father still alive?",
+                    "is_correct": true
+                },
+                {
+                    "text": "Guards, arrest these men immediately!"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yes! He finally dropped the act and spoke to them in their native language.",
+                    "pose": "extatic_jump"
+                },
+                "wrong": {
+                    "text": "Nope! He actually dropped the act and revealed his true identity as their brother.",
+                    "pose": "amazed"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "scared",
+            "text": "The brothers were absolutely paralyzed with fear.",
+            "image_asset": "gen_22_02"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scratching",
+            "text": "Think about it for a second."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "The little brother they betrayed and sold was now the ruler of Egypt."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "angry",
+            "text": "He had every single right to demand their lives."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "thinking",
+            "text": "But instead of ordering their execution, what did Joseph tell them to do?",
+            "options": [
+                {
+                    "text": "Come closer to him",
+                    "is_correct": true
+                },
+                {
+                    "text": "Beg for his mercy on their knees"
+                },
+                {
+                    "text": "Write a thousand-word apology essay"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Exactly. He gently invited them to step closer, closing the distance between them.",
+                    "pose": "subtle_smile"
+                },
+                "wrong": {
+                    "text": "Haha, no essay! He actually just gently invited them to step closer to him.",
+                    "pose": "laughing"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "pointing_up",
+            "text": "When they nervously approached, Joseph said something incredibly profound.",
+            "image_asset": "gen_22_03"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "subtle_smile",
+            "text": "He told them not to be angry or distressed with themselves for selling him."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "Why did Joseph say they shouldn't be angry about their past betrayal?",
+            "options": [
+                {
+                    "text": "Because he actually liked being a slave"
+                },
+                {
+                    "text": "Because he got a really cool palace out of it"
+                },
+                {
+                    "text": "Because God actually sent him ahead to save lives",
+                    "is_correct": true
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Spot on! He saw that God used their terrible sin to eventually save millions from starvation.",
+                    "pose": "extatic_jump"
+                },
+                "wrong": {
+                    "text": "Not quite! He told them that God used their terrible actions to bring about a massive rescue plan.",
+                    "pose": "explaining"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "Joseph gave up his right to destroy the very people who destroyed him."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "in_love",
+            "text": "That is what true, disarming forgiveness looks like.",
+            "image_asset": "gen_22_04"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "True forgiveness requires giving up your right to destroy the people who hurt you, breaking the toxic cycle of revenge."
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, when I am deeply hurt, give me the supernatural strength to forgive those who wronged me instead of settling the score. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "intrigued",
+            "text": "The family is miraculously reunited and saved from starvation. But when their father Jacob eventually dies, will Joseph's mercy really hold up?"
+        }
+    ]
+}

@@ -1,0 +1,175 @@
+{
+    "meta": {
+        "id": "gen_03",
+        "title": "Blood in the Dirt",
+        "bible_ref": "Genesis 4:1 - 4:16"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "thinking",
+            "text": "Ever noticed how hard it is to be happy for someone?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "Like when your friend succeeds and you... don't?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "That exact feeling hit Adam and Eve’s first kids, Cain and Abel."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "idle",
+            "text": "Both brothers brought offerings to God."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "shocked",
+            "text": "And for reasons we aren't fully told, God accepted Abel's offering, but rejected Cain's.",
+            "image_asset": "gen_02_01"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "So how do you think Cain reacted to being passed over?",
+            "options": [
+                {
+                    "text": "He asked God for constructive feedback"
+                },
+                {
+                    "text": "He got furious as hell",
+                    "is_correct": true
+                },
+                {
+                    "text": "He congratulated his brother with a firm handshake"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yep. He let that resentment completely consume him.",
+                    "pose": "pointing_up"
+                },
+                "wrong": {
+                    "text": "Not quite! He actually got incredibly angry.",
+                    "pose": "dejected"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "angry",
+            "text": "Instead of looking inward, Cain let jealousy rot his heart.",
+            "image_asset": "gen_02_02"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "It's so much easier to be mad at someone else's success than to fix our own mess."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "thinking",
+            "text": "But before Cain did anything physical, God pulled him aside, and told him:"
+        },
+        {
+            "type": "info_img",
+            "character_pose": "explaining",
+            "text": "\"Sin is a predator crouching at your door, but you must master it.\"",
+            "image_asset": "gen_02_03"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "shocked",
+            "text": "Do you think Cain took God's warning to heart and cooled off?",
+            "options": [
+                {
+                    "text": "No, he invited Abel to a field and murdered him",
+                    "is_correct": true
+                },
+                {
+                    "text": "Yes, they talked it out over a campfire"
+                },
+                {
+                    "text": "He was offened but eventually cooled off"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Sadly, yes. He let the anger completely take over.",
+                    "pose": "crying"
+                },
+                "wrong": {
+                    "text": "I wish! Tragically, Cain let his anger win and committed the first murder.",
+                    "pose": "crying"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "pose": "dejected",
+            "text": "Just one generation after the garden, human jealousy had already spilled blood.",
+            "image_asset": "gen_02_04"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "waiting",
+            "text": "And when God asked Cain where his brother was..."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "subtle_smile",
+            "text": "...Cain tried to be nonchalant about it."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "scratching",
+            "text": "What did he say to the Creator of the universe?",
+            "options": [
+                {
+                    "text": "\"Am I my brother's keeper?\"",
+                    "is_correct": true
+                },
+                {
+                    "text": "\"I think he went hunting.\""
+                },
+                {
+                    "text": "\"Look over there, a bird!\""
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Exactly. He tried to brush off the responsibility entirely.",
+                    "pose": "pointing_up"
+                },
+                "wrong": {
+                    "text": "Not really! He famously replied, \"Am I my brother's keeper?\"",
+                    "pose": "laughing"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "We might not be committing crimes, but we face that same danger of resentment every day."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "scared",
+            "text": "If we let it build up, it turns into a predator that consumes us.",
+            "image_asset": "gen_02_05"
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, when resentment creeps into my heart, help me recognize it and master it before it masters me. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "If it only took one single generation to escalate to murder, how dark is the rest of the world about to get?"
+        }
+    ]
+}

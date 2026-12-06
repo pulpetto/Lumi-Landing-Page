@@ -1,0 +1,198 @@
+{
+    "meta": {
+        "id": "gen_16",
+        "title": "The Midnight Wrestling Match",
+        "bible_ref": "Genesis 32:1-32"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "thinking",
+            "text": "Ever faced a situation so terrifying, you tried to plan for every possible worst-case scenario?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "Maybe you lost sleep mapping out exactly how to protect yourself?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "Jacob is having the ultimate panic attack."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "waiting",
+            "text": "He is finally heading home after twenty years..."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "shocked",
+            "text": "...but he just got word that his brother Esau is marching toward him with an army of 400 men.",
+            "image_asset": "gen_16_01"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "What did Jacob do to prepare for his angry brother's arrival?",
+            "options": [
+                {
+                    "text": "He sent his family away and stayed completely alone",
+                    "is_correct": true
+                },
+                {
+                    "text": "He built a massive stone fortress"
+                },
+                {
+                    "text": "He put on a fake mustache and hid in a bush"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yep! He divided his family and sent them ahead, leaving himself totally isolated in the dark.",
+                    "pose": "scared"
+                },
+                "wrong": {
+                    "text": "Haha, not quite! He actually sent his entire family away, leaving himself completely alone in the dark.",
+                    "pose": "explaining"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "Alone in the wilderness, terrified of tomorrow..."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "...Jacob is suddenly attacked in the pitch black."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "intrigued",
+            "text": "But it wasn't Esau."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "shocked",
+            "text": "Jacob finds himself locked in a brutal, physical wrestling match with a mysterious man.",
+            "image_asset": "gen_16_02"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "muscular",
+            "text": "They fight in the dirt for hours. All night long."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "This wasn't just a physical brawl."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "thinking",
+            "text": "It was the physical climax of Jacob's entire life of fighting for control."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "scratching",
+            "text": "As dawn approached, what did this mysterious wrestler do to Jacob?",
+            "options": [
+                {
+                    "text": "He dislocated Jacob's hip with a single touch",
+                    "is_correct": true
+                },
+                {
+                    "text": "He completely vanished into thin air"
+                },
+                {
+                    "text": "He asked for a quick water break"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Right! With just one supernatural touch, he shattered Jacob's physical strength.",
+                    "pose": "shocked"
+                },
+                "wrong": {
+                    "text": "Nope! He actually just touched Jacob's hip and completely dislocated it.",
+                    "pose": "scared"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "crying",
+            "text": "In agonizing pain, Jacob finally realizes he isn't fighting a normal man."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "amazed",
+            "text": "He is wrestling with God Himself."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "Even with a broken hip, Jacob refuses to let go."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "What did a crippled, desperate Jacob demand before he would let go?",
+            "options": [
+                {
+                    "text": "Bless me!",
+                    "is_correct": true
+                },
+                {
+                    "text": "Give me a head start to run away!"
+                },
+                {
+                    "text": "Tell me the secret to your wrestling moves!"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Exactly! Stripped of all his tricks, he finally begs God for a true blessing.",
+                    "pose": "praying"
+                },
+                "wrong": {
+                    "text": "Haha, no! Completely out of options, he desperately begged God for a blessing.",
+                    "pose": "explaining"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "in_love",
+            "text": "God gives him a new name—Israel, which literally means 'wrestles with God'.",
+            "image_asset": "gen_16_03"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "True transformation requires us to stop running and face our deepest fears."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "praying",
+            "text": "We have to let God break our stubborn self-reliance."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "subtle_smile",
+            "text": "We often try to manage our anxiety through frantic planning, but true peace only comes when we surrender to God."
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, when I am exhausted from trying to control my life, break my self-reliance and help me surrender to Your grace. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "Jacob survived the night, but he is limping, vulnerable, and completely out of tricks. Esau has arrived. Is this the end?"
+        }
+    ]
+}

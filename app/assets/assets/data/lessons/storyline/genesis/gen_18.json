@@ -1,0 +1,199 @@
+{
+    "meta": {
+        "id": "gen_18",
+        "title": "The Coat and the Pit",
+        "bible_ref": "Genesis 37:1-36"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "thinking",
+            "text": "Ever had a sibling or friend who just couldn't stop bragging?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scratching",
+            "text": "It is annoying, right?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "intrigued",
+            "text": "Now imagine they were also your dad's absolute favorite."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "That was Joseph."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "His dad Jacob made it extremely obvious he was the golden child."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "amazed",
+            "text": "He even gave him a vibrant, multi-colored coat just to prove it.",
+            "image_asset": "gen_18_01"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "How do you think Joseph handled his brothers' growing jealousy?",
+            "options": [
+                {
+                    "text": "He humbled himself and apologized"
+                },
+                {
+                    "text": "He flaunted grandiose dreams about ruling over them",
+                    "is_correct": true
+                },
+                {
+                    "text": "He started a fashion blog"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yep. He literally told them dreams where they all bowed down to him.",
+                    "pose": "pointing_up"
+                },
+                "wrong": {
+                    "text": "I wish! Instead, he proudly told them dreams where they all bowed down to him.",
+                    "pose": "dejected"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "Pride completely blinds us to how our actions affect the people around us."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "shocked",
+            "text": "Joseph was so caught up in his own hype that he didn't notice the resentment boiling over.",
+            "image_asset": "gen_18_02"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "One day, while his brothers were working far from home, Joseph showed up."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "This was their breaking point."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "Unchecked jealousy always escalates into something far worse."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "reading_concerned",
+            "text": "What did the brothers do when they saw the golden child approaching?",
+            "options": [
+                {
+                    "text": "They gave him the silent treatment"
+                },
+                {
+                    "text": "They ripped off his coat and threw him in a pit",
+                    "is_correct": true
+                },
+                {
+                    "text": "They challenged him to a wrestling match"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Brutal, right? They stripped him of his pride and threw him in a hole.",
+                    "pose": "crying"
+                },
+                "wrong": {
+                    "text": "If only it was that mild. They actually ripped his coat off and threw him into a dark pit.",
+                    "pose": "scared"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "crying",
+            "text": "In an instant, the favored son lost everything.",
+            "image_asset": "gen_18_03"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "His status, his protection, and his freedom were gone."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "angry",
+            "text": "But throwing him in a pit wasn't enough for his brothers."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "shocked",
+            "text": "How did they decide to get rid of Joseph permanently?",
+            "options": [
+                {
+                    "text": "They abandoned him to wild animals"
+                },
+                {
+                    "text": "They sold him to passing slave traders",
+                    "is_correct": true
+                },
+                {
+                    "text": "They tied him to a wild camel"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yes. Cold-blooded human trafficking of their own flesh and blood.",
+                    "pose": "crying"
+                },
+                "wrong": {
+                    "text": "Nope. They actually sold their own flesh and blood to passing slave traders.",
+                    "pose": "dejected"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "scared",
+            "text": "To cover their tracks, they dipped his famous coat in animal blood.",
+            "image_asset": "gen_18_04"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "crying",
+            "text": "They brought it to their dad and told him Joseph was dead."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "Toxic jealousy didn't just ruin a relationship."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "It completely destroyed an entire family."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "Pride blinds us to the feelings of others, and unchecked envy will always escalate into violence and destruction."
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, when I feel arrogant or jealous, expose the pride in my heart before it harms the people around me. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "Joseph is dragged away in chains to a foreign empire. How will a spoiled teenager survive as a slave?"
+        }
+    ]
+}

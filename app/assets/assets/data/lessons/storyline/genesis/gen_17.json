@@ -1,0 +1,173 @@
+{
+    "meta": {
+        "id": "gen_17",
+        "title": "The Unthinkable Embrace",
+        "bible_ref": "Genesis 33:1-17"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "thinking",
+            "text": "Have you ever wronged someone so badly that you were terrified to face them again?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "The anxiety of waiting for them to get even can completely consume you."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "After a long, sleepless night of wrestling with God..."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "...Jacob is finally about to face his brother Esau."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "scared",
+            "text": "He limps forward, knowing Esau is marching toward him with an army of 400 men.",
+            "image_asset": "gen_17_01"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "What was Jacob expecting to happen when he finally saw his brother?",
+            "options": [
+                {
+                    "text": "A joyful, heartwarming family reunion"
+                },
+                {
+                    "text": "To be brutally killed on the spot",
+                    "is_correct": true
+                },
+                {
+                    "text": "To split their inheritance 50/50"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yep. Remember, Jacob stole his blessing 20 years ago, and Esau swore to kill him.",
+                    "pose": "scared"
+                },
+                "wrong": {
+                    "text": "Not even close! With an army of 400 men approaching, Jacob was fully expecting a bloodbath.",
+                    "pose": "explaining"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "Jacob limps to the front of his family, completely vulnerable."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "crying",
+            "text": "He bows down to the ground seven times in absolute terror."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "waiting",
+            "text": "He holds his breath, just waiting for the sword to strike."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "thinking",
+            "text": "But when Esau actually reached Jacob, what did he do?",
+            "options": [
+                {
+                    "text": "He gave Jacob a stern, angry lecture"
+                },
+                {
+                    "text": "He ran, threw his arms around him, and wept",
+                    "is_correct": true
+                },
+                {
+                    "text": "He demanded his birthright back"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Exactly! Esau completely dropped his grudge and embraced his brother.",
+                    "pose": "crying"
+                },
+                "wrong": {
+                    "text": "Nope! Esau actually ran toward him, threw his arms around his neck, and burst into tears.",
+                    "pose": "shocked"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "shocked",
+            "text": "Instead of the violent vengeance Jacob fully deserved...",
+            "image_asset": "gen_17_02"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "amazed",
+            "text": "...he received an unthinkable embrace."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "crying",
+            "text": "The staggering, disarming relief in that moment changed everything.",
+            "image_asset": "gen_17_03"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "Jacob looked at Esau and said that seeing his forgiving face..."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "in_love",
+            "text": "...was like seeing the face of God."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "What does this shocking moment teach us about grace?",
+            "options": [
+                {
+                    "text": "Grudges are totally worth holding onto"
+                },
+                {
+                    "text": "True forgiveness brings a breathtaking freedom",
+                    "is_correct": true
+                },
+                {
+                    "text": "You have to earn forgiveness by bowing seven times"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Right. Letting go of vengeance brings a deep relief that completely heals us.",
+                    "pose": "praying"
+                },
+                "wrong": {
+                    "text": "Haha, definitely not! It teaches us that true grace is shockingly counter-cultural and freeing.",
+                    "pose": "laughing"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "Grace is shocking and counter-cultural. Seeing the face of someone who forgives you is like seeing the face of God."
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, when I am weighed down by a grudge or terrified by my own mistakes, give me the courage to embrace Your radical grace. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scratching",
+            "text": "The brothers are reconciled, but Jacob's massive, messy family is full of jealousy and trauma. What happens when Jacob starts playing favorites, just like his father did?"
+        }
+    ]
+}

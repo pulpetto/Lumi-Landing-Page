@@ -1,0 +1,174 @@
+{
+    "meta": {
+        "id": "gen_09",
+        "title": "Ashes and Intercession",
+        "bible_ref": "Genesis 18:16 - 19:29"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "thinking",
+            "text": "Have you ever known someone stuck in a really toxic environment?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "subtle_smile",
+            "text": "You desperately want to pull them out, but part of them still wants to stay."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "reading_concerned",
+            "text": "Abraham's nephew, Lot, was living in a place exactly like that: the city of Sodom.",
+            "image_asset": "gen_09_01"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "God told Abraham that the violence and systemic evil in Sodom had become too extreme to ignore."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "How did Abraham react when God said He was going to investigate Sodom?",
+            "options": [
+                {
+                    "text": "He packed some popcorn to watch the show"
+                },
+                {
+                    "text": "He boldly negotiated with God to save the innocent",
+                    "is_correct": true
+                },
+                {
+                    "text": "He cheered for their destruction"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Exactly! Abraham passionately advocated for the people there.",
+                    "pose": "extatic_jump"
+                },
+                "wrong": {
+                    "text": "Haha, not quite! He actually boldly negotiated with God to save the innocent.",
+                    "pose": "subtle_smile"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "amazed",
+            "text": "Abraham literally haggled with the Creator of the universe!",
+            "image_asset": "gen_09_02"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "God agreed to spare the entire city if even ten righteous people could be found."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "Tragically... there weren't even ten."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "scared",
+            "text": "God's angels rushed to Lot's house to drag his family out before the city burned.",
+            "image_asset": "gen_09_03"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "shocked",
+            "text": "As they ran for their lives, what strict rule did the angels give them?",
+            "options": [
+                {
+                    "text": "Make sure to pack the good silver"
+                },
+                {
+                    "text": "Sprint in a zigzag pattern"
+                },
+                {
+                    "text": "Don't look back",
+                    "is_correct": true
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Spot on. They were ordered to run and never look back at the destruction.",
+                    "pose": "pointing_up"
+                },
+                "wrong": {
+                    "text": "Not exactly! The angels gave them one strict command: Do not look back.",
+                    "pose": "explaining"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "waiting",
+            "text": "They were supposed to run toward safety and completely abandon the toxic city."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "crying",
+            "text": "But as fire rained down, Lot's wife hesitated, looked back, and turned into a pillar of salt.",
+            "image_asset": "gen_09_04"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "thinking",
+            "text": "Why was simply looking over her shoulder such a fatal mistake?",
+            "options": [
+                {
+                    "text": "It showed her heart was still clinging to the evil she was leaving",
+                    "is_correct": true
+                },
+                {
+                    "text": "She was warned about the harsh flash photography"
+                },
+                {
+                    "text": "She slowed everyone else down during the escape"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yes. It wasn't just a physical glance, but a deep spiritual longing for what she left behind.",
+                    "pose": "praying"
+                },
+                "wrong": {
+                    "text": "Actually, it wasn't a practical physical rule. Her hesitation proved her heart was still tied to the toxic culture.",
+                    "pose": "reading_concerned"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "Her heart was still deeply tied to a culture that was literally destroying her."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "pointing_up",
+            "text": "God invites us to passionately advocate for others, just like Abraham did."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "But He also warns us that unchecked, systemic evil has real consequences."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "subtle_smile",
+            "text": "We cannot walk toward freedom while clinging to the toxicity we are supposed to leave behind."
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, when I am tempted to look back at things I should be walking away from, give me the courage to keep moving toward You. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "intrigued",
+            "text": "God spared Lot, but the wait for Abraham's true heir has now lasted 25 agonizing years. Will the impossible baby ever arrive?"
+        }
+    ]
+}

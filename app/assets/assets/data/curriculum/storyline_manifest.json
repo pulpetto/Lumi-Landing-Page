@@ -1,0 +1,184 @@
+{
+    "path_id": "storyline",
+    "books": [
+        {
+            "id": "genesis",
+            "title": "Genesis",
+            "chest_reward": {
+                "chest_file_path": "assets/rive/journey_assets/chests/01_genesis_chest.riv",
+                "reward_name": "Fig Leaf Apron",
+                "reward_file_path": "assets/rive/sanctuary/items/fig_leaf_apron.riv",
+                "reward_category": "torso",
+                "reward_theme_color": "37FF00"
+            },
+            "acts": [
+                {
+                    "id": "gen_act_1",
+                    "title": "Genesis Act 1: The Beautiful, Broken Beginning",
+                    "painting_reward": "assets/images/curriculum/storyline/genesis/gen_act_1.jpeg",
+                    "lessons": [
+                        {
+                            "id": "gen_01",
+                            "file_path": "storyline/genesis/act_1/gen_01.json",
+                            "title": "Out of Nothing",
+                            "bible_ref": "Genesis 1:1 - 2:3"
+                        },
+                        {
+                            "id": "gen_02",
+                            "file_path": "storyline/genesis/act_1/gen_02.json",
+                            "title": "The Whisper in the Garden",
+                            "bible_ref": "Genesis 2:15 - 3:24"
+                        },
+                        {
+                            "id": "gen_03",
+                            "file_path": "storyline/genesis/act_1/gen_03.json",
+                            "title": "Blood in the Dirt",
+                            "bible_ref": "Genesis 4:1 - 4:16"
+                        },
+                        {
+                            "id": "gen_04",
+                            "file_path": "storyline/genesis/act_1/gen_04.json",
+                            "title": "The Waters Rise",
+                            "bible_ref": "Genesis 6:1 - 8:22"
+                        },
+                        {
+                            "id": "gen_05",
+                            "file_path": "storyline/genesis/act_1/gen_05.json",
+                            "title": "Bricks and Babble",
+                            "bible_ref": "Genesis 9:1-17, 11:1-9"
+                        }
+                    ]
+                },
+                {
+                    "id": "gen_act_2",
+                    "title": "Genesis Act 2: The Promise and the Pilgrim",
+                    "painting_reward": "assets/images/curriculum/storyline/genesis/gen_act_2.jpeg",
+                    "lessons": [
+                        {
+                            "id": "gen_06",
+                            "file_path": "storyline/genesis/act_2/gen_06.json",
+                            "title": "The Step Into the Unknown",
+                            "bible_ref": "Genesis 12:1-20"
+                        },
+                        {
+                            "id": "gen_07",
+                            "file_path": "storyline/genesis/act_2/gen_07.json",
+                            "title": "The Smoking Firepot",
+                            "bible_ref": "Genesis 15:1-21"
+                        },
+                        {
+                            "id": "gen_08",
+                            "file_path": "storyline/genesis/act_2/gen_08.json",
+                            "title": "Forcing God's Hand",
+                            "bible_ref": "Genesis 16:1-16"
+                        },
+                        {
+                            "id": "gen_09",
+                            "file_path": "storyline/genesis/act_2/gen_09.json",
+                            "title": "Ashes and Intercession",
+                            "bible_ref": "Genesis 18:16 - 19:29"
+                        },
+                        {
+                            "id": "gen_10",
+                            "file_path": "storyline/genesis/act_2/gen_10.json",
+                            "title": "The God Who Sees the Outcast",
+                            "bible_ref": "Genesis 21:1-21"
+                        },
+                        {
+                            "id": "gen_11",
+                            "file_path": "storyline/genesis/act_2/gen_11.json",
+                            "title": "The Knife on the Mountain",
+                            "bible_ref": "Genesis 22:1-19"
+                        }
+                    ]
+                },
+                {
+                    "id": "gen_act_3",
+                    "title": "Genesis Act 3: The Wrestler and the Runaway",
+                    "painting_reward": "assets/images/curriculum/storyline/genesis/gen_act_3.jpeg",
+                    "lessons": [
+                        {
+                            "id": "gen_12",
+                            "file_path": "storyline/genesis/act_3/gen_12.json",
+                            "title": "The Stolen Blessing",
+                            "bible_ref": "Genesis 27:1-41"
+                        },
+                        {
+                            "id": "gen_13",
+                            "file_path": "storyline/genesis/act_3/gen_13.json",
+                            "title": "The Stairway in the Desert",
+                            "bible_ref": "Genesis 28:10-22"
+                        },
+                        {
+                            "id": "gen_14",
+                            "file_path": "storyline/genesis/act_3/gen_14.json",
+                            "title": "The Con-Man Gets Conned",
+                            "bible_ref": "Genesis 29:1-30"
+                        },
+                        {
+                            "id": "gen_15",
+                            "file_path": "storyline/genesis/act_3/gen_15.json",
+                            "title": "The War for Love",
+                            "bible_ref": "Genesis 29:31 - 30:24"
+                        },
+                        {
+                            "id": "gen_16",
+                            "file_path": "storyline/genesis/act_3/gen_16.json",
+                            "title": "The Midnight Wrestling Match",
+                            "bible_ref": "Genesis 32:1-32"
+                        },
+                        {
+                            "id": "gen_17",
+                            "file_path": "storyline/genesis/act_3/gen_17.json",
+                            "title": "The Unthinkable Embrace",
+                            "bible_ref": "Genesis 33:1-17"
+                        }
+                    ]
+                },
+                {
+                    "id": "gen_act_4",
+                    "title": "Genesis Act 4: The Dreamer and the Deliverer",
+                    "painting_reward": "assets/images/curriculum/storyline/genesis/gen_act_4.jpeg",
+                    "lessons": [
+                        {
+                            "id": "gen_18",
+                            "file_path": "storyline/genesis/act_4/gen_18.json",
+                            "title": "The Coat and the Pit",
+                            "bible_ref": "Genesis 37:1-36"
+                        },
+                        {
+                            "id": "gen_19",
+                            "file_path": "storyline/genesis/act_4/gen_19.json",
+                            "title": "The Empty Room",
+                            "bible_ref": "Genesis 39:1-23"
+                        },
+                        {
+                            "id": "gen_20",
+                            "file_path": "storyline/genesis/act_4/gen_20.json",
+                            "title": "The Forgotten Man",
+                            "bible_ref": "Genesis 40:1 - 41:40"
+                        },
+                        {
+                            "id": "gen_21",
+                            "file_path": "storyline/genesis/act_4/gen_21.json",
+                            "title": "The Silver Cup",
+                            "bible_ref": "Genesis 42:1 - 44:34"
+                        },
+                        {
+                            "id": "gen_22",
+                            "file_path": "storyline/genesis/act_4/gen_22.json",
+                            "title": "The Unmasking",
+                            "bible_ref": "Genesis 45:1-28"
+                        },
+                        {
+                            "id": "gen_23",
+                            "file_path": "storyline/genesis/act_4/gen_23.json",
+                            "title": "What You Meant for Evil",
+                            "bible_ref": "Genesis 50:15-26"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

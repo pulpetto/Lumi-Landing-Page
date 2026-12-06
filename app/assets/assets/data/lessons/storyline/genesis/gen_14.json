@@ -1,0 +1,194 @@
+{
+    "meta": {
+        "id": "gen_14",
+        "title": "The Con-Man Gets Conned",
+        "bible_ref": "Genesis 29:1-30"
+    },
+    "screens": [
+        {
+            "type": "intro",
+            "character_pose": "thinking",
+            "text": "Have you ever done something super shady to get ahead..."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "...and then had that exact same toxic behavior happen to you?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "Jacob, the ultimate family con-man, is about to learn this lesson the hard way."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "in_love",
+            "text": "After running away from home, he fell head-over-heels for a woman named Rachel."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "amazed",
+            "text": "He wanted to marry her so badly...",
+            "image_asset": "gen_14_01"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "...that he made a massive deal with her father, Laban."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "intrigued",
+            "text": "What deal did Jacob make to marry Rachel?",
+            "options": [
+                {
+                    "text": "He offered Laban his favorite shiny desert rock"
+                },
+                {
+                    "text": "He promised to work for Laban for 7 grueling years",
+                    "is_correct": true
+                },
+                {
+                    "text": "He promised to do all the cooking and cleaning for a month"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Yep! 7 years of hard labor just to marry the woman he loved.",
+                    "pose": "shocked"
+                },
+                "wrong": {
+                    "text": "Haha, not quite! He actually agreed to 7 grueling years of hard labor.",
+                    "pose": "laughing"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading",
+            "text": "The Bible says those seven years felt like just a few days..."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "in_love",
+            "text": "...because he loved her so deeply."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "waiting",
+            "text": "Finally, the wedding night arrived."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "scared",
+            "text": "It was pitch black in the tent, and the bride wore a heavy veil.",
+            "image_asset": "gen_14_02"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "shocked",
+            "text": "But when the morning sun lit up the room..."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scared",
+            "text": "...Jacob got the absolute shock of his life."
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "thinking",
+            "text": "What did Jacob discover when he woke up the next morning?",
+            "options": [
+                {
+                    "text": "Rachel had stolen his sandals and ran away"
+                },
+                {
+                    "text": "Laban was standing there with a surprise breakfast"
+                },
+                {
+                    "text": "He realized he was actually married to Rachel's older sister, Leah",
+                    "is_correct": true
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Exactly. He looked over and realized he had been completely played by his new father-in-law.",
+                    "pose": "crying"
+                },
+                "wrong": {
+                    "text": "No! He looked over and realized he was lying next to Rachel's older sister, Leah.",
+                    "pose": "shocked"
+                }
+            }
+        },
+        {
+            "type": "info_img",
+            "character_pose": "angry",
+            "text": "Laban used the darkness and a thick veil to pull off the ultimate scam.",
+            "image_asset": "gen_14_03"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "scratching",
+            "text": "Wait a minute... does that trick sound familiar?"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "shocked",
+            "text": "Jacob had literally just used a disguise to trick his own blind father!"
+        },
+        {
+            "type": "question_single_choice",
+            "character_pose": "thinking",
+            "text": "Why would God allow Jacob to be completely scammed like this?",
+            "options": [
+                {
+                    "text": "Because God thought a prank would lighten the mood"
+                },
+                {
+                    "text": "To break his pride by letting him taste his own toxic methods",
+                    "is_correct": true
+                },
+                {
+                    "text": "To give him a sweet two-for-one marriage deal"
+                }
+            ],
+            "feedback": {
+                "correct": {
+                    "text": "Right. God often lets us experience the painful consequences of our own deceit to humble us.",
+                    "pose": "praying"
+                },
+                "wrong": {
+                    "text": "Definitely not! God allowed it to break Jacob's pride by letting him taste his own toxic methods.",
+                    "pose": "explaining"
+                }
+            }
+        },
+        {
+            "type": "info_text",
+            "character_pose": "dejected",
+            "text": "It’s a painful but necessary reality check."
+        },
+        {
+            "type": "info_img",
+            "character_pose": "pointing_up",
+            "text": "You simply cannot outsmart the consequences of your own actions.",
+            "image_asset": "gen_14_04"
+        },
+        {
+            "type": "info_text",
+            "character_pose": "explaining",
+            "text": "What you sow, you will eventually reap. God allows us to experience the pain of our own deceptive methods to break our pride."
+        },
+        {
+            "type": "prayer_hold",
+            "character_pose": "praying",
+            "text": "God, when my pride makes me think I can cheat the system, humble my heart. Help me build my life on honesty instead of manipulation. Amen."
+        },
+        {
+            "type": "info_text",
+            "character_pose": "reading_concerned",
+            "text": "Jacob is now trapped in a messy, resentful marriage with two sisters who are about to turn their home into a battleground."
+        }
+    ]
+}
