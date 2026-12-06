@@ -42,7 +42,7 @@ _flutter.buildConfig = {"engineRevision":"371f77202a73e8dff57a8b3bff75bca55c090a
 
 
 // Version main.dart.js per build so browsers never run a stale copy after a deploy.
-var lumiBuildHash = "1865563731" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */;
+var lumiBuildHash = "1265180523" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */;
 _flutter.buildConfig.builds.forEach(function (build) {
   if (build.mainJsPath) build.mainJsPath += '?v=' + lumiBuildHash;
 });
